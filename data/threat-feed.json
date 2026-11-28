@@ -7,6 +7,20 @@
     "snippet": "Cross-platform password manager pCloud Pass has confirmed it was targeted by a cyber attack after users reported seeing unknown devices bein"
   },
   {
+    "source": "BleepingComputer",
+    "title": "College Board confirms data breach after unauthorized password changes",
+    "link": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
+    "date": "2026-11-28",
+    "snippet": "College Board has confirmed it suffered a data breach after students reported unexpected password changes on Thanksgiving, and the organizat"
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
+    "link": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
+    "date": "2026-11-28",
+    "snippet": "Official distribution channels for the Q-Dir and DesktopOK Windows utilities were compromised to deliver trojanized installers containing Py"
+  },
+  {
     "source": "The Hacker News",
     "title": "Suspected Vietnam-Linked Hackers Target Southeast Asia in South China Sea Espionage Campaign",
     "link": "https://thehackernews.com/2026/11/suspected-vietnam-linked-hackers-target.html",
@@ -54,20 +68,6 @@
     "link": "https://www.bleepingcomputer.com/news/security/unpatched-cacti-zero-day-with-public-poc-gives-remote-code-execution/",
     "date": "2026-11-27",
     "snippet": "A zero-day vulnerability in the Cacti network monitoring platform has been publicly disclosed, along with a proof-of-concept exploit that le"
-  },
-  {
-    "source": "BleepingComputer",
-    "title": "US Air Force cloud platform reportedly hacked in latest federal breach",
-    "link": "https://www.bleepingcomputer.com/news/security/us-air-force-cloud-platform-reportedly-hacked-in-latest-federal-breach/",
-    "date": "2026-11-27",
-    "snippet": "Hackers have reportedly breached the US Air Force's Cloud One computing platform, adding to a recent wave of cyberattacks affecting US gover"
-  },
-  {
-    "source": "BleepingComputer",
-    "title": "Your Firewall Isn't Enough: The Hidden Risk of Unmanaged VMs",
-    "link": "https://www.bleepingcomputer.com/news/security/your-firewall-isnt-enough-the-hidden-risk-of-unmanaged-vms/",
-    "date": "2026-11-27",
-    "snippet": "Forgotten virtual machines, unpatched servers, and excessive access permissions can create security blind spots across IT infrastructure. IS"
   },
   {
     "source": "Krebs on Security",
