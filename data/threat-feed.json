@@ -1,6 +1,13 @@
 [
   {
     "source": "BleepingComputer",
+    "title": "New Balance Japan suffers breach exposing 3.7 million customer records",
+    "link": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
+    "date": "2026-11-29",
+    "snippet": "New Balance Japan has announced it suffered a third-party data breach that exposed 3.74 million customer records from its online store. [..."
+  },
+  {
+    "source": "BleepingComputer",
     "title": "Webz.io launches self-service dark web APIs with free monthly credits",
     "link": "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/",
     "date": "2026-11-29",
@@ -61,13 +68,6 @@
     "link": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-password-manager-hack-after-suspicious-login-alerts/",
     "date": "2026-11-27",
     "snippet": "The pCloud Pass password manager suffered a cyberattack, with users reporting that unknown devices had connected to their accounts even with"
-  },
-  {
-    "source": "BleepingComputer",
-    "title": "New Boston Scientific data breach exposes personal, medical info",
-    "link": "https://www.bleepingcomputer.com/news/security/new-boston-scientific-data-breach-exposes-personal-medical-info/",
-    "date": "2026-11-27",
-    "snippet": "Medical technology company Boston Scientific is sending data breach notices to individuals affected by a cyberattack on the firm. [...]"
   },
   {
     "source": "Krebs on Security",
