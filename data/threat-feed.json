@@ -1,73 +1,73 @@
 [
   {
     "source": "The Hacker News",
-    "title": "USB2Shell Linux Kernel Flaw Lets Malicious USB Devices Gain Root Access Without Login",
-    "link": "https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html",
-    "date": "2026-12-01",
-    "snippet": "A crafted USB device can make an unpatched Linux machine run an attacker's command as root, without anyone logging in, mounting a drive, or "
+    "title": "Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes",
+    "link": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html",
+    "date": "2026-12-02",
+    "snippet": "Microsoft has disclosed details of a \"rapid, adaptive intrusion\" at an unspecified internet service provider (ISP) that involved the use of "
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "Google upgrades Android security and scam protection features",
+    "link": "https://www.bleepingcomputer.com/news/google/google-upgrades-android-security-and-scam-protection-features/",
+    "date": "2026-12-02",
+    "snippet": "Google has announced new Android security and privacy improvements to protect users against online scams, suspicious calls, and social engin"
   },
   {
     "source": "The Hacker News",
-    "title": "Hackers Breach Canada's Military Export Permit System in Suspected AI-Assisted Attack",
-    "link": "https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html",
+    "title": "WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread",
+    "link": "https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html",
     "date": "2026-12-01",
-    "snippet": "A breach of Canada's online system for military and strategic export permits was uncovered last Wednesday, during weeks of unauthorized acti"
+    "snippet": "Meta-owned WhatsApp on Monday urged Apple iOS users to update their devices to the latest version following the discovery of malware being u"
   },
   {
     "source": "The Hacker News",
-    "title": "Hackers Target Critical WP Rocket Flaw Allowing Unauthenticated Remote Code Execution",
-    "link": "https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html",
+    "title": "Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot",
+    "link": "https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html",
     "date": "2026-12-01",
-    "snippet": "Threat actors are actively exploiting a newly patched critical security flaw in the WP Rocket caching plugin for WordPress. The vulnerabilit"
+    "snippet": "AI models at Google and Anthropic independently found a critical flaw in EDK II's network-boot code months before its October disclosure, th"
   },
   {
     "source": "The Hacker News",
-    "title": "Google to Let Users Stop AI Training on Their Data Without Losing Search History",
-    "link": "https://thehackernews.com/2026/12/google-to-let-users-stop-ai-training-on.html",
+    "title": "Docker Sandboxes Flaw Lets Malicious AI Agent Kit Updates Steal Developers' API Keys",
+    "link": "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html",
     "date": "2026-12-01",
-    "snippet": "Google on Monday said it's introducing a new granular setting that gives users more control of their data, allowing them to opt out of their"
+    "snippet": "A flaw in Docker Sandboxes, which runs AI coding agents inside isolated virtual machines, meant a third-party agent kit could steal the API "
   },
   {
     "source": "The Hacker News",
-    "title": "Hackers Exploit Rejetto HFS to Target Check Point Servers as CISA Flags Two Flaws",
-    "link": "https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html",
+    "title": "Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures",
+    "link": "https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html",
     "date": "2026-12-01",
-    "snippet": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added two security flaws impacting Rejetto HTTP File Server (HFS)"
+    "snippet": "Attackers have flooded Hugging Face and GitHub with thousands of fake game-cheat pages that steer users toward malware, and the one payload "
   },
   {
     "source": "BleepingComputer",
-    "title": "Xerox replacing UK printer QR labels after old domain serves porn",
-    "link": "https://www.bleepingcomputer.com/news/security/xerox-replacing-uk-printer-qr-labels-after-old-domain-serves-porn/",
+    "title": "Docker Sandboxes bug could leak AI API keys via malicious updates",
+    "link": "https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/",
     "date": "2026-12-01",
-    "snippet": "Xerox is replacing printer service labels in the UK after QR codes linked to an expired legacy domain now displaying adult content. The comp"
+    "snippet": "A vulnerability in Docker Sandboxes, a tool for running AI coding agents in isolated environments, could leak developers' API keys to an att"
   },
   {
     "source": "BleepingComputer",
-    "title": "New Google Authenticator update locks iOS 27 users out of accounts",
-    "link": "https://www.bleepingcomputer.com/news/security/google-authenticator-app-crashes-on-ios-blocks-access-to-2fa-codes/",
-    "date": "2026-11-30",
-    "snippet": "A new Google Authenticator update released today is causing the app to crash immediately upon launch on iPhones running iOS 27, preventing u"
+    "title": "Fake 2FA and AI apps on Microsoft Store hide backdoors",
+    "link": "https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/",
+    "date": "2026-12-01",
+    "snippet": "Fake Windows applications disguised as two-factor authentication tools and an AI image upscaler were available on the Microsoft Store betwee"
   },
   {
     "source": "BleepingComputer",
-    "title": "Turnitin confirms student data exposed in education platform breach",
-    "link": "https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/",
-    "date": "2026-11-30",
-    "snippet": "Education technology company Turnitin has issued an update on last week's cyberattack, confirming that threat actors gained unauthorized acc"
+    "title": "UK probes suspected AI-powered cyberattack on pensions department",
+    "link": "https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department/",
+    "date": "2026-12-01",
+    "snippet": "The Department for Work and Pensions (DWP) in the UK was compromised last week in a cyberattack that likely relied on artificial intelligenc"
   },
   {
     "source": "BleepingComputer",
-    "title": "German drugstore dm discloses Bazaarvoice customer data breach",
-    "link": "https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/",
-    "date": "2026-11-30",
-    "snippet": "German drugstore retailer dm informed customers that their personal information were exposed in a data breach at Bazaarvoice, a third-party "
-  },
-  {
-    "source": "BleepingComputer",
-    "title": "Hackers exploit critical WordPress WP Rocket flaw to breach sites",
-    "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/",
-    "date": "2026-11-30",
-    "snippet": "Hackers are actively exploiting a critical flaw, tracked as CVE-2026-125812, in the WP Rocket caching plugin that allows executing arbitrary"
+    "title": "Canada says AI-driven attack breached its export permit system",
+    "link": "https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/",
+    "date": "2026-12-01",
+    "snippet": "Canada's federal government took its New Export Controls Online (NEXCOL) system offline after hackers breached it using AI-powered tools. [."
   },
   {
     "source": "Krebs on Security",
