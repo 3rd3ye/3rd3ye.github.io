@@ -1,73 +1,80 @@
 [
   {
     "source": "The Hacker News",
-    "title": "Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes",
-    "link": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html",
+    "title": "How Hackers Exploit MFA: Webinar Reveals Lessons From 6,000 Real-World Attacks",
+    "link": "https://thehackernews.com/2026/12/how-hackers-exploit-mfa-webinar-reveals.html",
+    "date": "2026-12-03",
+    "snippet": "Having multi-factor authentication (MFA) in place doesn't mean your organization is safe from account takeover. Attackers are using AI to cr"
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Patches Take Weeks, Here's What to Do Until Then",
+    "link": "https://thehackernews.com/2026/12/patches-take-weeks-heres-what-to-do.html",
+    "date": "2026-12-03",
+    "snippet": "When a new vulnerability comes out, most teams wait for the patch. The problem is that’s usually still weeks away, and exposure starts long "
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution",
+    "link": "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html",
+    "date": "2026-12-03",
+    "snippet": "A proof-of-concept exploit is now public for a critical flaw in vBulletin that allows anyone without an account to run operating system comm"
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Autonomous AI Hacker Targets Perplexity, Reportedly Breaches Two Other Companies",
+    "link": "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html",
+    "date": "2026-12-03",
+    "snippet": "Artificial intelligence (AI) company Perplexity has disclosed that its infrastructure was the target of an unsuccessful attack conducted by "
+  },
+  {
+    "source": "The Hacker News",
+    "title": "NSA Urges Immediate Post-Quantum Migration After Undisclosed AI Cryptography Discoveries",
+    "link": "https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html",
+    "date": "2026-12-03",
+    "snippet": "The U.S. National Security Agency yesterday told the owners, operators, and vendors of National Security Systems (NSS) to accelerate their t"
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "Zero-Click attacks in Microsoft 365 Copilot enabled data theft",
+    "link": "https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/",
+    "date": "2026-12-03",
+    "snippet": "Three zero-click attacks, collectively called ReLeak, bypass prompt injection protections in Microsoft 365 Copilot and could let an attacker"
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "UK announces ransomware payment ban for public sector orgs",
+    "link": "https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/",
+    "date": "2026-12-03",
+    "snippet": "The United Kingdom has announced that public sector organizations and critical national infrastructure providers will be banned from paying "
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "Microsoft: November Windows updates break Autodesk cloud sync",
+    "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-november-windows-11-updates-break-autodesk-cloud-sync/",
+    "date": "2026-12-03",
+    "snippet": "Microsoft says Autodesk users are experiencing cloud sync errors after installing the November 2026 Windows 11 security update (KB5132061) o"
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "Port of Rotterdam Authority discloses data breach after cyberattack",
+    "link": "https://www.bleepingcomputer.com/news/security/port-of-rotterdam-authority-investigates-data-breach-exposing-employee-info/",
+    "date": "2026-12-03",
+    "snippet": "The Port of Rotterdam Authority says that threat actors have gained access to employees' personal information in a recent cyberattack. [...]"
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "Microsoft: Recent Windows updates cause boot issues on some PCs",
+    "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-recent-windows-updates-cause-boot-issues-on-some-pcs/",
+    "date": "2026-12-03",
+    "snippet": "Microsoft has confirmed that Windows 11 updates released since October 2026 are causing boot issues on systems with outdated PxHlpa64.sys dr"
+  },
+  {
+    "source": "Krebs on Security",
+    "title": "Lawmakers Probe Data Security at ID Verification Firms",
+    "link": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
     "date": "2026-12-02",
-    "snippet": "Microsoft has disclosed details of a \"rapid, adaptive intrusion\" at an unspecified internet service provider (ISP) that involved the use of "
-  },
-  {
-    "source": "BleepingComputer",
-    "title": "Google upgrades Android security and scam protection features",
-    "link": "https://www.bleepingcomputer.com/news/google/google-upgrades-android-security-and-scam-protection-features/",
-    "date": "2026-12-02",
-    "snippet": "Google has announced new Android security and privacy improvements to protect users against online scams, suspicious calls, and social engin"
-  },
-  {
-    "source": "The Hacker News",
-    "title": "WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread",
-    "link": "https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html",
-    "date": "2026-12-01",
-    "snippet": "Meta-owned WhatsApp on Monday urged Apple iOS users to update their devices to the latest version following the discovery of malware being u"
-  },
-  {
-    "source": "The Hacker News",
-    "title": "Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot",
-    "link": "https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html",
-    "date": "2026-12-01",
-    "snippet": "AI models at Google and Anthropic independently found a critical flaw in EDK II's network-boot code months before its October disclosure, th"
-  },
-  {
-    "source": "The Hacker News",
-    "title": "Docker Sandboxes Flaw Lets Malicious AI Agent Kit Updates Steal Developers' API Keys",
-    "link": "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html",
-    "date": "2026-12-01",
-    "snippet": "A flaw in Docker Sandboxes, which runs AI coding agents inside isolated virtual machines, meant a third-party agent kit could steal the API "
-  },
-  {
-    "source": "The Hacker News",
-    "title": "Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures",
-    "link": "https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html",
-    "date": "2026-12-01",
-    "snippet": "Attackers have flooded Hugging Face and GitHub with thousands of fake game-cheat pages that steer users toward malware, and the one payload "
-  },
-  {
-    "source": "BleepingComputer",
-    "title": "Docker Sandboxes bug could leak AI API keys via malicious updates",
-    "link": "https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/",
-    "date": "2026-12-01",
-    "snippet": "A vulnerability in Docker Sandboxes, a tool for running AI coding agents in isolated environments, could leak developers' API keys to an att"
-  },
-  {
-    "source": "BleepingComputer",
-    "title": "Fake 2FA and AI apps on Microsoft Store hide backdoors",
-    "link": "https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/",
-    "date": "2026-12-01",
-    "snippet": "Fake Windows applications disguised as two-factor authentication tools and an AI image upscaler were available on the Microsoft Store betwee"
-  },
-  {
-    "source": "BleepingComputer",
-    "title": "UK probes suspected AI-powered cyberattack on pensions department",
-    "link": "https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department/",
-    "date": "2026-12-01",
-    "snippet": "The Department for Work and Pensions (DWP) in the UK was compromised last week in a cyberattack that likely relied on artificial intelligenc"
-  },
-  {
-    "source": "BleepingComputer",
-    "title": "Canada says AI-driven attack breached its export permit system",
-    "link": "https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/",
-    "date": "2026-12-01",
-    "snippet": "Canada's federal government took its New Export Controls Online (NEXCOL) system offline after hackers breached it using AI-powered tools. [."
+    "snippet": "Lawmakers in the House and Senate are investigating the data security and privacy practices of leading ID verification companies, following "
   },
   {
     "source": "Krebs on Security",
@@ -75,12 +82,5 @@
     "link": "https://krebsonsecurity.com/2026/11/cto-of-ransomwarehelp-indicted-for-wire-fraud/",
     "date": "2026-11-21",
     "snippet": "The chief technology officer and co-founder of ransomwarehelp.com, a six year old Florida business that claimed to use \"advanced cryptograph"
-  },
-  {
-    "source": "Krebs on Security",
-    "title": "Attackers Used Optimizely to A/B Test Malware on Top Websites",
-    "link": "https://krebsonsecurity.com/2026/11/attackers-used-optimizely-to-a-b-test-malware-on-top-websites/",
-    "date": "2026-11-18",
-    "snippet": "At least 178 top web destinations unwittingly served a variety of malware exploits against visitors over the past 24 hours thanks to a secur"
   }
 ]
