@@ -36,6 +36,13 @@
   },
   {
     "source": "BleepingComputer",
+    "title": "G.SKILL website hacked to distribute malware in software downloads",
+    "link": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
+    "date": "2026-12-04",
+    "snippet": "The official website of computer accessory manufacturer G.SKILL has been hacked, and threat actors have modified software download links to "
+  },
+  {
+    "source": "BleepingComputer",
     "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
     "link": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
     "date": "2026-12-04",
@@ -61,13 +68,6 @@
     "link": "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/",
     "date": "2026-12-04",
     "snippet": "A campaign targeting Roblox users has promoted malicious Chrome extensions through hundreds of YouTube videos, leading viewers to download e"
-  },
-  {
-    "source": "BleepingComputer",
-    "title": "OpenEMR healthcare software bugs exploited for credential theft",
-    "link": "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/",
-    "date": "2026-12-04",
-    "snippet": "Threat actors began exploiting multiple vulnerabilities in the open-source OpenEMR electronic health records system within 24 hours of their"
   },
   {
     "source": "Krebs on Security",
