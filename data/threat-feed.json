@@ -1,6 +1,20 @@
 [
   {
     "source": "The Hacker News",
+    "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
+    "link": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
+    "date": "2026-12-05",
+    "snippet": "Researchers at OpenAI and Anthropic separately found the cryptography weaknesses behind this week's U.S. government warning, the two compani"
+  },
+  {
+    "source": "The Hacker News",
+    "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
+    "link": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
+    "date": "2026-12-05",
+    "snippet": "Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure orga"
+  },
+  {
+    "source": "The Hacker News",
     "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
     "link": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
     "date": "2026-12-05",
@@ -21,18 +35,25 @@
     "snippet": "The Canadian Centre for Cyber Security has warned that two now-patched security flaws impacting the Service Provider Console have come under"
   },
   {
-    "source": "The Hacker News",
-    "title": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
-    "link": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
+    "source": "BleepingComputer",
+    "title": "Mixpanel discloses new security breach impacting customers",
+    "link": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
     "date": "2026-12-05",
-    "snippet": "A previously unknown Italian spyware vendor named Robco SpA managed to sneak a spyware app into the Apple App Store, where it managed to sta"
+    "snippet": "Analytics platform Mixpanel has disclosed a new security incident after threat actors exploited a vulnerability in third-party software to g"
   },
   {
-    "source": "The Hacker News",
-    "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
-    "link": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
+    "source": "BleepingComputer",
+    "title": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
+    "link": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
     "date": "2026-12-05",
-    "snippet": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Friday added three flaws impacting Ping Identity PingIDM (formerly Forge"
+    "snippet": "Anthropic and OpenAI have disclosed that researchers at both companies independently discovered weaknesses in cryptography currently used to"
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "GL.iNet admits using reverse shells on routers during breach response",
+    "link": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
+    "date": "2026-12-05",
+    "snippet": "GL.iNet has confirmed it initiated reverse-shell connections to customer routers while responding to a November security breach, using an IP"
   },
   {
     "source": "BleepingComputer",
@@ -47,27 +68,6 @@
     "link": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
     "date": "2026-12-04",
     "snippet": "The official website of computer accessory manufacturer G.SKILL has been hacked, and threat actors have modified software download links to "
-  },
-  {
-    "source": "BleepingComputer",
-    "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
-    "link": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
-    "date": "2026-12-04",
-    "snippet": "Hackers are targeting JetBrains TeamCity On-Premises in attacks that exploit a critical vulnerability tracked as CVE-2026-136858 to hijack b"
-  },
-  {
-    "source": "BleepingComputer",
-    "title": "Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings",
-    "link": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/",
-    "date": "2026-12-04",
-    "snippet": "Google has announced that Chrome will stop trusting digital certificates issued by certificate authorities using ECDSA P-256 keys in March 2"
-  },
-  {
-    "source": "BleepingComputer",
-    "title": "Vibe hacking: AI lowers the bar for tinkerers and attackers",
-    "link": "https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/",
-    "date": "2026-12-04",
-    "snippet": "AI-assisted \"vibe hacking\" is making it easier for people to modify their devices, conduct security research, and carry out cyberattacks. Ge"
   },
   {
     "source": "Krebs on Security",
