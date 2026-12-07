@@ -1,73 +1,73 @@
 [
   {
-    "source": "BleepingComputer",
-    "title": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
-    "link": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/",
-    "date": "2026-12-06",
-    "snippet": "An open-source honeypot called ArtexPot turns the tables on the ARTEX AI pentesting framework by exploiting a flaw in the platform to \"hack "
-  },
-  {
-    "source": "BleepingComputer",
-    "title": "Liberty Mutual investigates data breach after hackers email customers",
-    "link": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
-    "date": "2026-12-06",
-    "snippet": "Liberty Mutual is investigating a data breach involving a third-party vendor after a new data extortion group known as Redwire began emailin"
-  },
-  {
-    "source": "BleepingComputer",
-    "title": "Principal Financial Group hit by cyberattack, takes systems offline",
-    "link": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
-    "date": "2026-12-06",
-    "snippet": "Principal Financial Group suffered a security breach that prompted the company to take all its systems offline, causing service disruptions "
-  },
-  {
-    "source": "BleepingComputer",
-    "title": "FBI urges automated defenses against AI-powered cyberattacks",
-    "link": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/",
-    "date": "2026-12-06",
-    "snippet": "The FBI is warning that hackers are using artificial intelligence to automate cyberattacks against government agencies and private sector or"
-  },
-  {
-    "source": "BleepingComputer",
-    "title": "Monash IVF data breach exposes fertility, patient data",
-    "link": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/",
-    "date": "2026-12-06",
-    "snippet": "Australian healthcare company Monash IVF Group said hackers breached its network and stole health and fertility treatment information about "
+    "source": "The Hacker News",
+    "title": "⚡ Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More",
+    "link": "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html",
+    "date": "2026-12-07",
+    "snippet": "How much can go wrong while you're doing everything you're supposed to? Reading your work email, installing a tool with good reviews, visiti"
   },
   {
     "source": "The Hacker News",
-    "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
-    "link": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
-    "date": "2026-12-05",
-    "snippet": "Researchers at OpenAI and Anthropic separately found the cryptography weaknesses behind this week's U.S. government warning, the two compani"
+    "title": "The Detection Gap AI-driven Attackers Are Exploiting—And How to Close It",
+    "link": "https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html",
+    "date": "2026-12-07",
+    "snippet": "Attackers using AI only have to change one thing to beat a single-stage detection. An AI SOC is only as effective as the detections that fee"
   },
   {
     "source": "The Hacker News",
-    "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
-    "link": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
-    "date": "2026-12-05",
-    "snippet": "Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure orga"
+    "title": "TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution",
+    "link": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html",
+    "date": "2026-12-07",
+    "snippet": "TeamViewer on Monday released security updates for all supported platforms, including a fix for a critical vulnerability chain that could al"
   },
   {
     "source": "The Hacker News",
-    "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
-    "link": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
-    "date": "2026-12-05",
-    "snippet": "Google Chrome plans to stop trusting websites whose certificate chains rely on a certificate authority (CA) key that uses ECDSA P-256, one o"
+    "title": "Poland’s PM Says NSO Group Had Full Access to Data Gathered Through Pegasus Spyware",
+    "link": "https://thehackernews.com/2026/12/polands-pm-says-nso-group-had-full.html",
+    "date": "2026-12-07",
+    "snippet": "Polish Prime Minister Donald Tusk last week disclosed that NSO Group, the Israeli company behind the Pegasus spyware, had complete access to"
   },
   {
     "source": "The Hacker News",
-    "title": "The State of Cybersecurity in the Age of AI",
-    "link": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html",
-    "date": "2026-12-05",
-    "snippet": "Insights and innovations from the companies shaping what comes next Featuring: Cybersecurity is entering a period of rapid change. Cloud env"
+    "title": "Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor",
+    "link": "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html",
+    "date": "2026-12-07",
+    "snippet": "Cybersecurity researchers have disclosed multiple cyber espionage campaigns orchestrated by an India-nexus threat actor dubbed Patchwork (ak"
   },
   {
-    "source": "The Hacker News",
-    "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
-    "link": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
-    "date": "2026-12-05",
-    "snippet": "The Canadian Centre for Cyber Security has warned that two now-patched security flaws impacting the Service Provider Console have come under"
+    "source": "BleepingComputer",
+    "title": "Grand Theft Access: How GTA VI Became a Lure in a Cybercrime Ecosystem",
+    "link": "https://www.bleepingcomputer.com/news/security/grand-theft-access-how-gta-vi-became-a-lure-in-a-cybercrime-ecosystem/",
+    "date": "2026-12-07",
+    "snippet": "Cybercriminals are exploiting interest in GTA VI to distribute infostealers, steal payment information, and deploy remote access malware. Fl"
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "DoorDash hack allegedly exposed 274 million email addresses",
+    "link": "https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/",
+    "date": "2026-12-07",
+    "snippet": "Breach notification service Have I Been Pwned (HIBP) received 274 million unique email addresses allegedly obtained from the DoorDash hack d"
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "TeamViewer urges customers to patch max severity RCE chain",
+    "link": "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/",
+    "date": "2026-12-07",
+    "snippet": "Remote access software company TeamViewer warned customers on Monday to immediately patch a chain of vulnerabilities that can let attackers "
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "NRG Energy discloses data breach exposing customer information",
+    "link": "https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/",
+    "date": "2026-12-07",
+    "snippet": "Fortune 500 company NRG Energy has disclosed a data breach after attackers stole the personal information of an unknown number of customers."
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "CISA warns of actively exploited Microsoft Azure vulnerability",
+    "link": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/",
+    "date": "2026-12-07",
+    "snippet": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies to mitigate a Microsoft Azure API Management (API"
   },
   {
     "source": "Krebs on Security",
