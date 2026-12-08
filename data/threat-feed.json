@@ -1,5 +1,19 @@
 [
   {
+    "source": "BleepingComputer",
+    "title": "AARP takes systems offline over AI-related security concerns",
+    "link": "https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns/",
+    "date": "2026-12-08",
+    "snippet": "AARP has taken some of its online systems offline to strengthen security safeguards amid what it describes as rapid changes in artificial in"
+  },
+  {
+    "source": "The Hacker News",
+    "title": "AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets",
+    "link": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html",
+    "date": "2026-12-07",
+    "snippet": "An unknown threat actor has been observed leveraging a large language model (LLM)-assisted workflow to target three different entities, with"
+  },
+  {
     "source": "The Hacker News",
     "title": "⚡ Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More",
     "link": "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html",
@@ -28,46 +42,32 @@
     "snippet": "Polish Prime Minister Donald Tusk last week disclosed that NSO Group, the Israeli company behind the Pegasus spyware, had complete access to"
   },
   {
-    "source": "The Hacker News",
-    "title": "Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor",
-    "link": "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html",
+    "source": "BleepingComputer",
+    "title": "Hackers flood GitHub with fake Windows apps to spread infostealers",
+    "link": "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/",
     "date": "2026-12-07",
-    "snippet": "Cybersecurity researchers have disclosed multiple cyber espionage campaigns orchestrated by an India-nexus threat actor dubbed Patchwork (ak"
+    "snippet": "Threat actors are flooding GitHub with hundreds of fake repositories impersonating popular Windows applications to distribute information-st"
   },
   {
     "source": "BleepingComputer",
-    "title": "Grand Theft Access: How GTA VI Became a Lure in a Cybercrime Ecosystem",
-    "link": "https://www.bleepingcomputer.com/news/security/grand-theft-access-how-gta-vi-became-a-lure-in-a-cybercrime-ecosystem/",
+    "title": "Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach",
+    "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/",
     "date": "2026-12-07",
-    "snippet": "Cybercriminals are exploiting interest in GTA VI to distribute infostealers, steal payment information, and deploy remote access malware. Fl"
+    "snippet": "Cloud computing company NHN Cloud has confirmed that hackers compromised its infrastructure by exploiting vulnerabilities in NVIDIA GPU driv"
   },
   {
     "source": "BleepingComputer",
-    "title": "DoorDash hack allegedly exposed 274 million email addresses",
-    "link": "https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/",
+    "title": "LG Energy Solution cyberattack disrupts global production",
+    "link": "https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/",
     "date": "2026-12-07",
-    "snippet": "Breach notification service Have I Been Pwned (HIBP) received 274 million unique email addresses allegedly obtained from the DoorDash hack d"
+    "snippet": "LG Energy Solution Co. suspended production at all its global facilities as a precaution after detecting a cyberattack over the weekend. [.."
   },
   {
     "source": "BleepingComputer",
-    "title": "TeamViewer urges customers to patch max severity RCE chain",
-    "link": "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/",
+    "title": "HashiCorp GitHub breach exposes keys used to publish software",
+    "link": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/",
     "date": "2026-12-07",
-    "snippet": "Remote access software company TeamViewer warned customers on Monday to immediately patch a chain of vulnerabilities that can let attackers "
-  },
-  {
-    "source": "BleepingComputer",
-    "title": "NRG Energy discloses data breach exposing customer information",
-    "link": "https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/",
-    "date": "2026-12-07",
-    "snippet": "Fortune 500 company NRG Energy has disclosed a data breach after attackers stole the personal information of an unknown number of customers."
-  },
-  {
-    "source": "BleepingComputer",
-    "title": "CISA warns of actively exploited Microsoft Azure vulnerability",
-    "link": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/",
-    "date": "2026-12-07",
-    "snippet": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies to mitigate a Microsoft Azure API Management (API"
+    "snippet": "Hackers compromised two HashiCorp bot accounts to run credential-stealing workflows across 12 repositories, including Vault and major Terraf"
   },
   {
     "source": "Krebs on Security",
