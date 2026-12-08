@@ -1,73 +1,73 @@
 [
   {
-    "source": "BleepingComputer",
-    "title": "AARP takes systems offline over AI-related security concerns",
-    "link": "https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns/",
+    "source": "The Hacker News",
+    "title": "5 AI Attacks of 2026: What to Test on Your Website Now",
+    "link": "https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html",
     "date": "2026-12-08",
-    "snippet": "AARP has taken some of its online systems offline to strengthen security safeguards amid what it describes as rapid changes in artificial in"
+    "snippet": "TL;DR AI agents did real operational work in 2026. They scanned applications, exploited weaknesses, and helped steal data. Human involvement"
   },
   {
     "source": "The Hacker News",
-    "title": "AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets",
-    "link": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html",
-    "date": "2026-12-07",
-    "snippet": "An unknown threat actor has been observed leveraging a large language model (LLM)-assisted workflow to target three different entities, with"
+    "title": "Linux Issues 2,300+ CVE Notices in 2 Weeks, Including 9-Year-Old TCP Port Hijacking Flaw",
+    "link": "https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html",
+    "date": "2026-12-08",
+    "snippet": "A nine-year-old flaw in the Linux kernel allows an unprivileged local user to take over a TCP port that another user's service is listening "
   },
   {
     "source": "The Hacker News",
-    "title": "⚡ Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More",
-    "link": "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html",
-    "date": "2026-12-07",
-    "snippet": "How much can go wrong while you're doing everything you're supposed to? Reading your work email, installing a tool with good reviews, visiti"
+    "title": "Google Releases Android 18 Beta 1 With NFC Relay Attack Protections and Rust PNG Codec",
+    "link": "https://thehackernews.com/2026/12/google-releases-android-18-beta-1-with.html",
+    "date": "2026-12-08",
+    "snippet": "Google has previewed the next major iteration of Android, outlining changes for contactless payments and a Rust-based PNG codec in its Skia "
   },
   {
     "source": "The Hacker News",
-    "title": "The Detection Gap AI-driven Attackers Are Exploiting—And How to Close It",
-    "link": "https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html",
-    "date": "2026-12-07",
-    "snippet": "Attackers using AI only have to change one thing to beat a single-stage detection. An AI SOC is only as effective as the detections that fee"
+    "title": "HashiCorp Urges Users to Pause Automated Terraform and Vault Upgrades After CI Attack",
+    "link": "https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html",
+    "date": "2026-12-08",
+    "snippet": "HashiCorp has restricted new software releases and advised users to temporarily avoid automated upgrades of Terraform, Vault, and its other "
   },
   {
     "source": "The Hacker News",
-    "title": "TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution",
-    "link": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html",
-    "date": "2026-12-07",
-    "snippet": "TeamViewer on Monday released security updates for all supported platforms, including a fix for a critical vulnerability chain that could al"
-  },
-  {
-    "source": "The Hacker News",
-    "title": "Poland’s PM Says NSO Group Had Full Access to Data Gathered Through Pegasus Spyware",
-    "link": "https://thehackernews.com/2026/12/polands-pm-says-nso-group-had-full.html",
-    "date": "2026-12-07",
-    "snippet": "Polish Prime Minister Donald Tusk last week disclosed that NSO Group, the Israeli company behind the Pegasus spyware, had complete access to"
+    "title": "WhatsApp Rolls Out On-Device Scam Detection With End-to-End Encryption Preserved",
+    "link": "https://thehackernews.com/2026/12/whatsapp-rolls-out-on-device-scam.html",
+    "date": "2026-12-08",
+    "snippet": "Meta-owned WhatsApp has begun to roll out Scam Alert, an optional feature that warns users when they receive a message from someone that's l"
   },
   {
     "source": "BleepingComputer",
-    "title": "Hackers flood GitHub with fake Windows apps to spread infostealers",
-    "link": "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/",
-    "date": "2026-12-07",
-    "snippet": "Threat actors are flooding GitHub with hundreds of fake repositories impersonating popular Windows applications to distribute information-st"
+    "title": "Nestlé investigates cyberattack claimed by two hacking groups",
+    "link": "https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/",
+    "date": "2026-12-08",
+    "snippet": "Swiss food and beverage giant Nestlé is investigating a cybersecurity incident after two hacking groups claimed they breached the company's "
   },
   {
     "source": "BleepingComputer",
-    "title": "Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach",
-    "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/",
-    "date": "2026-12-07",
-    "snippet": "Cloud computing company NHN Cloud has confirmed that hackers compromised its infrastructure by exploiting vulnerabilities in NVIDIA GPU driv"
+    "title": "When There Is No Patch: Five Layers an MSP Needs Against Zero-Day Attacks",
+    "link": "https://www.bleepingcomputer.com/news/security/when-there-is-no-patch-five-layers-an-msp-needs-against-zero-day-attacks/",
+    "date": "2026-12-08",
+    "snippet": "Zero-day attacks leave managed service providers scrambling to protect client environments when no vendor patch is available. Acronis examin"
   },
   {
     "source": "BleepingComputer",
-    "title": "LG Energy Solution cyberattack disrupts global production",
-    "link": "https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/",
-    "date": "2026-12-07",
-    "snippet": "LG Energy Solution Co. suspended production at all its global facilities as a precaution after detecting a cyberattack over the weekend. [.."
+    "title": "CISA orders feds to mitigate exploited Exchange flaw by Thursday",
+    "link": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/",
+    "date": "2026-12-08",
+    "snippet": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies on Monday to mitigate an actively exploited Excha"
   },
   {
     "source": "BleepingComputer",
-    "title": "HashiCorp GitHub breach exposes keys used to publish software",
-    "link": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/",
-    "date": "2026-12-07",
-    "snippet": "Hackers compromised two HashiCorp bot accounts to run credential-stealing workflows across 12 repositories, including Vault and major Terraf"
+    "title": "Australia Post discloses data breach affecting 5 million customers",
+    "link": "https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/",
+    "date": "2026-12-08",
+    "snippet": "Australia Post has disclosed a data breach after attackers stole the data of 5 million customers and 335,000 current and former employees. ["
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "Woolworths shuts down website, online shopping after new breach",
+    "link": "https://www.bleepingcomputer.com/news/security/woolworths-shuts-down-website-online-shopping-after-new-breach/",
+    "date": "2026-12-08",
+    "snippet": "Retail giant Woolworths, which operates Australia's largest supermarket chain, has shut down its website and online shopping after a new sec"
   },
   {
     "source": "Krebs on Security",
