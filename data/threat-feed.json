@@ -1,5 +1,33 @@
 [
   {
+    "source": "Krebs on Security",
+    "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
+    "link": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
+    "date": "2026-12-09",
+    "snippet": "Microsoft today released updates to plug more than 1,300 security holes in Windows and related software, the second-largest Patch Tuesday ev"
+  },
+  {
+    "source": "The Hacker News",
+    "title": "531 Websites Try to Trick AI Coding Agents Into Handing Over Entire Git Repositories",
+    "link": "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html",
+    "date": "2026-12-08",
+    "snippet": "Cybersecurity researchers have disclosed details of an indirect prompt injection (IDPI) campaign spanning 531 domains that transmits Git rep"
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Fortra Revokes All Current Cobalt Strike License Keys After Reported AI-Driven Cyberattack",
+    "link": "https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html",
+    "date": "2026-12-08",
+    "snippet": "Fortra has taken the step of revoking all current Cobalt Strike license keys following what it described as an artificial intelligence (AI)-"
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Cloud Infra Provider Latitude Shuts Down VMs, Urges Credential Rotation After Security Incident",
+    "link": "https://thehackernews.com/2026/12/cloud-infra-provider-latitude-shuts.html",
+    "date": "2026-12-08",
+    "snippet": "Cloud infrastructure provider Latitude.sh has suspended customer access to its virtual machines and taken its management services offline wh"
+  },
+  {
     "source": "The Hacker News",
     "title": "5 AI Attacks of 2026: What to Test on Your Website Now",
     "link": "https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html",
@@ -14,60 +42,39 @@
     "snippet": "A nine-year-old flaw in the Linux kernel allows an unprivileged local user to take over a TCP port that another user's service is listening "
   },
   {
-    "source": "The Hacker News",
-    "title": "Google Releases Android 18 Beta 1 With NFC Relay Attack Protections and Rust PNG Codec",
-    "link": "https://thehackernews.com/2026/12/google-releases-android-18-beta-1-with.html",
+    "source": "BleepingComputer",
+    "title": "Anthropic blocks AI-assisted cryptanalysis amid fears of ECC weakness",
+    "link": "https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/",
     "date": "2026-12-08",
-    "snippet": "Google has previewed the next major iteration of Android, outlining changes for contactless payments and a Rust-based PNG codec in its Skia "
-  },
-  {
-    "source": "The Hacker News",
-    "title": "HashiCorp Urges Users to Pause Automated Terraform and Vault Upgrades After CI Attack",
-    "link": "https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html",
-    "date": "2026-12-08",
-    "snippet": "HashiCorp has restricted new software releases and advised users to temporarily avoid automated upgrades of Terraform, Vault, and its other "
-  },
-  {
-    "source": "The Hacker News",
-    "title": "WhatsApp Rolls Out On-Device Scam Detection With End-to-End Encryption Preserved",
-    "link": "https://thehackernews.com/2026/12/whatsapp-rolls-out-on-device-scam.html",
-    "date": "2026-12-08",
-    "snippet": "Meta-owned WhatsApp has begun to roll out Scam Alert, an optional feature that warns users when they receive a message from someone that's l"
+    "snippet": "Anthropic has introduced new safeguards and updated its usage policy to prevent its Claude AI models from developing new methods to break wi"
   },
   {
     "source": "BleepingComputer",
-    "title": "Nestlé investigates cyberattack claimed by two hacking groups",
-    "link": "https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/",
+    "title": "AI-assisted hackers stole auth secrets in Apereo CAS attacks",
+    "link": "https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/",
     "date": "2026-12-08",
-    "snippet": "Swiss food and beverage giant Nestlé is investigating a cybersecurity incident after two hacking groups claimed they breached the company's "
+    "snippet": "A threat actor using an LLM-assisted attack framework compromised three organizations running Apereo Central Authentication Service (CAS), a"
   },
   {
     "source": "BleepingComputer",
-    "title": "When There Is No Patch: Five Layers an MSP Needs Against Zero-Day Attacks",
-    "link": "https://www.bleepingcomputer.com/news/security/when-there-is-no-patch-five-layers-an-msp-needs-against-zero-day-attacks/",
+    "title": "AGCO cyberattack disrupts manufacturing, delays customer orders",
+    "link": "https://www.bleepingcomputer.com/news/security/agco-cyberattack-disrupts-manufacturing-delays-customer-orders/",
     "date": "2026-12-08",
-    "snippet": "Zero-day attacks leave managed service providers scrambling to protect client environments when no vendor patch is available. Acronis examin"
+    "snippet": "AGCO Corporation disclosed a cybersecurity incident affecting PTx, its precision agriculture technology business, disrupting manufacturing o"
   },
   {
     "source": "BleepingComputer",
-    "title": "CISA orders feds to mitigate exploited Exchange flaw by Thursday",
-    "link": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/",
+    "title": "ExtendThemes supply chain attack creates rogue WordPress admins",
+    "link": "https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins/",
     "date": "2026-12-08",
-    "snippet": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies on Monday to mitigate an actively exploited Excha"
+    "snippet": "A supply-chain attack poisoned the notification feeds of eight WordPress plugins from ExtendThemes to execute malicious JavaScript and creat"
   },
   {
     "source": "BleepingComputer",
-    "title": "Australia Post discloses data breach affecting 5 million customers",
-    "link": "https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/",
+    "title": "Microsoft releases Windows 10 KB5134642 extended security update",
+    "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-windows-10-kb5134642-extended-security-update/",
     "date": "2026-12-08",
-    "snippet": "Australia Post has disclosed a data breach after attackers stole the data of 5 million customers and 335,000 current and former employees. ["
-  },
-  {
-    "source": "BleepingComputer",
-    "title": "Woolworths shuts down website, online shopping after new breach",
-    "link": "https://www.bleepingcomputer.com/news/security/woolworths-shuts-down-website-online-shopping-after-new-breach/",
-    "date": "2026-12-08",
-    "snippet": "Retail giant Woolworths, which operates Australia's largest supermarket chain, has shut down its website and online shopping after a new sec"
+    "snippet": "Microsoft released the Windows 10 KB5134642 extended security update, which includes this month's December 2026 Patch Tuesday fixes and a fe"
   },
   {
     "source": "Krebs on Security",
@@ -75,12 +82,5 @@
     "link": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
     "date": "2026-12-02",
     "snippet": "Lawmakers in the House and Senate are investigating the data security and privacy practices of leading ID verification companies, following "
-  },
-  {
-    "source": "Krebs on Security",
-    "title": "CTO of &#8216;RansomwareHelp&#8217; Indicted for Wire Fraud",
-    "link": "https://krebsonsecurity.com/2026/11/cto-of-ransomwarehelp-indicted-for-wire-fraud/",
-    "date": "2026-11-21",
-    "snippet": "The chief technology officer and co-founder of ransomwarehelp.com, a six year old Florida business that claimed to use \"advanced cryptograph"
   }
 ]
