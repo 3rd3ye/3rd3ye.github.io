@@ -1,73 +1,73 @@
 [
   {
     "source": "The Hacker News",
-    "title": "Russia-Linked Caspian Raven Hackers Target 36 Entities in Cyber Espionage Campaign",
-    "link": "https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html",
-    "date": "2026-12-09",
-    "snippet": "Cybersecurity researchers have disclosed details of a cyber espionage campaign targeting energy, defense, government, and aviation organizat"
+    "title": "The Hacker's Toolkit Is Already on Your Endpoints — This Webinar Shows How to Spot It",
+    "link": "https://thehackernews.com/2026/12/the-hackers-toolkit-is-already-on-your.html",
+    "date": "2026-12-10",
+    "snippet": "Your security team sees PowerShell running on an endpoint. It's a legitimate Windows utility, used every day by IT administrators. But this "
   },
   {
     "source": "The Hacker News",
-    "title": "26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu and Debian",
-    "link": "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html",
-    "date": "2026-12-09",
-    "snippet": "A flaw in the GNU C Library (glibc) that has existed since November 2000 could allow a local attacker to gain elevated privileges through se"
+    "title": "Hackers Turn OpenCode AI Coding Agent Into an Attack Tool Using Fake CAPTCHAs",
+    "link": "https://thehackernews.com/2026/12/hackers-turn-opencode-ai-coding-agent.html",
+    "date": "2026-12-10",
+    "snippet": "Microsoft haș disclosed details of a ClickFix campaign targeting cryptocurrency users to install a malicious browser extension and abuse a l"
   },
   {
     "source": "The Hacker News",
-    "title": "New TURNTAG Malware Alters Alarm and Safety Settings on Internet-Exposed Rockwell PLCs",
-    "link": "https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html",
-    "date": "2026-12-09",
-    "snippet": "Cybersecurity researchers have disclosed details of the tenth Industrial Control Systems (ICS)-focused malware that has been used to target "
+    "title": "Apache Patches Critical HTTP/2 Flaw That Could Allow RCE on Servers Using Reverse DNS Lookups",
+    "link": "https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html",
+    "date": "2026-12-10",
+    "snippet": "A critical flaw in Apache HTTP Server's HTTP/2 module allows a remote attacker to corrupt the server's memory, crash one of its child proces"
   },
   {
     "source": "The Hacker News",
-    "title": "Researchers Chain Four gVisor Flaws to Escape Container Sandbox and Gain Host Root",
-    "link": "https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html",
-    "date": "2026-12-09",
-    "snippet": "Four vulnerabilities in gVisor, the open-source sandbox created by Google to run untrusted code, let a malicious container image break out a"
+    "title": "Attackers Target Ivanti ITSM Just One Day After Patch Released for CVSS 10.0 RCE Flaw",
+    "link": "https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html",
+    "date": "2026-12-10",
+    "snippet": "Threat actors have been observed attempting to break into Ivanti IT Service Management (ITSM) and execute arbitrary code, according to telem"
   },
   {
     "source": "The Hacker News",
-    "title": "The Top 5 Predictions for AI Penetration Testing in 2027",
-    "link": "https://thehackernews.com/2026/12/the-top-5-predictions-for-ai.html",
-    "date": "2026-12-09",
-    "snippet": "For most of the past decade, enterprises could treat penetration testing as an annual checkpoint because their infrastructure changed slowly"
+    "title": "F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability",
+    "link": "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html",
+    "date": "2026-12-10",
+    "snippet": "Two security vulnerabilities impacting F5 BIG-IP Access Policy Manager (APM), AI Guardrails, and AI Red Team have come under active exploita"
   },
   {
     "source": "BleepingComputer",
-    "title": "Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE",
-    "link": "https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/",
-    "date": "2026-12-09",
-    "snippet": "A new vulnerability dubbed IIS2Bleed (CVE-2026-145705) in Microsoft Windows allows unauthenticated remote attackers to read server memory an"
+    "title": "Microsoft fixes printing issues triggered by security updates",
+    "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-printing-issues-caused-by-november-windows-security-updates/",
+    "date": "2026-12-10",
+    "snippet": "Microsoft has fixed a known issue that breaks printing for documents with complex formatting after installing the November 2026 Windows secu"
   },
   {
     "source": "BleepingComputer",
-    "title": "What Social Engineering Attacks in 2026 Taught Us About Identity Security",
-    "link": "https://www.bleepingcomputer.com/news/security/what-social-engineering-attacks-in-2026-taught-us-about-identity-security/",
-    "date": "2026-12-09",
-    "snippet": "Social engineering attacks in 2026 exposed weaknesses in employee identity verification, from IT support impersonation to fraudulent recruit"
+    "title": "Cisco warns of new Secure Email Gateway zero-day exploited in attacks",
+    "link": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks/",
+    "date": "2026-12-10",
+    "snippet": "Cisco warned customers to patch an actively exploited AsyncOS zero-day flaw that lets attackers gain root-level command execution on Secure "
   },
   {
     "source": "BleepingComputer",
-    "title": "Microsoft resolves SQL Server issues caused by Windows updates",
-    "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-resolves-sql-server-issues-caused-by-windows-updates/",
-    "date": "2026-12-09",
-    "snippet": "Microsoft has fixed a known issue that triggers SQL Server performance and stability problems after installing Windows updates released sinc"
+    "title": "Microsoft confirms Bluetooth issues after December Windows updates",
+    "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-bluetooth-calling-issues-after-december-updates/",
+    "date": "2026-12-10",
+    "snippet": "Microsoft has confirmed that this month's Windows 11 KB5135566 security update is causing Bluetooth issues that prevent users from making ca"
   },
   {
     "source": "BleepingComputer",
-    "title": "Emperador ransomware uses new SystemKiller tool to disable security",
-    "link": "https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/",
-    "date": "2026-12-09",
-    "snippet": "A relatively new ransomware group called Emperador is using a Microsoft-signed, custom tool called SystemKiller that can disable security pr"
+    "title": "Texas, Maryland confirm cyber incidents as unemployment sites go dark",
+    "link": "https://www.bleepingcomputer.com/news/security/texas-maryland-confirm-cyber-incidents-as-unemployment-sites-go-dark/",
+    "date": "2026-12-10",
+    "snippet": "The Texas Workforce Commission (TWC) has confirmed a cyber incident behind its days-long unemployment portal outage, following reports of hi"
   },
   {
     "source": "BleepingComputer",
-    "title": "Ivanti warns of max-severity ITSM remote code execution flaw",
-    "link": "https://www.bleepingcomputer.com/news/security/ivanti-warns-of-max-severity-itsm-remote-code-execution-flaw/",
-    "date": "2026-12-09",
-    "snippet": "​Ivanti has patched a maximum-severity flaw in its IT Service Management (ITSM) platforms that can be exploited to gain remote code executio"
+    "title": "Critical NemesIIS Microsoft flaw now widely exploited in attacks",
+    "link": "https://www.bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks/",
+    "date": "2026-12-10",
+    "snippet": "Threat actors have begun exploiting a critical ASP.NET vulnerability (dubbed NemesIIS) in widespread attacks hours after Microsoft released "
   },
   {
     "source": "Krebs on Security",
