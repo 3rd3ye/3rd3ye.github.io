@@ -1,6 +1,27 @@
 [
   {
     "source": "The Hacker News",
+    "title": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
+    "link": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
+    "date": "2026-12-12",
+    "snippet": "A breach of HashiCorp's HCP Terraform service affected some customers, the IBM-owned company said yesterday. It called them a \"small subset\""
+  },
+  {
+    "source": "The Hacker News",
+    "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
+    "link": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
+    "date": "2026-12-12",
+    "snippet": "Attackers using the ARTEX AI framework searched for machine keys, database credentials, and other secrets on servers they had broken into vi"
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
+    "link": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
+    "date": "2026-12-12",
+    "snippet": "Attackers suspected of belonging to Russia's Turla espionage group are using a Windows backdoor called ShadowWraith that compiles and runs C"
+  },
+  {
+    "source": "The Hacker News",
     "title": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
     "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
     "date": "2026-12-11",
@@ -12,27 +33,6 @@
     "link": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
     "date": "2026-12-11",
     "snippet": "Threat actors have been observed probing for a newly patched Microsoft HTTP.sys vulnerability called IIS2Bleed, according to Previdian. The "
-  },
-  {
-    "source": "The Hacker News",
-    "title": "Inside Pentera Apps: How an AI Agent Reasons Through an Attack",
-    "link": "https://thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html",
-    "date": "2026-12-11",
-    "snippet": "Everything looked right. A television was listed at $599.99, the shopping cart showed the correct price, and checkout worked the way it shou"
-  },
-  {
-    "source": "The Hacker News",
-    "title": "GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories",
-    "link": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html",
-    "date": "2026-12-11",
-    "snippet": "The May supply chain attack on GitHub exposed information that some of its enterprise customers had supplied to the company. The theft is no"
-  },
-  {
-    "source": "The Hacker News",
-    "title": "SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit",
-    "link": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html",
-    "date": "2026-12-11",
-    "snippet": "A security flaw impacting Microsoft SharePoint Server was exploited as a zero-day by a suspected China-nexus cyber espionage cluster dubbed "
   },
   {
     "source": "BleepingComputer",
