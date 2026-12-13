@@ -1,6 +1,20 @@
 [
   {
     "source": "The Hacker News",
+    "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
+    "link": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
+    "date": "2026-12-13",
+    "snippet": "A China-nexus threat actor has been observed leveraging lures related to the August 2026 Nepal-Tibet floods to target&nbsp; Tibetan organiza"
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps",
+    "link": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
+    "date": "2026-12-12",
+    "snippet": "A flaw in Ledger devices can allow an attacker to derive a private key once that key has signed enough transactions, the hardware wallet mak"
+  },
+  {
+    "source": "The Hacker News",
     "title": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
     "link": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
     "date": "2026-12-12",
@@ -21,18 +35,25 @@
     "snippet": "Attackers suspected of belonging to Russia's Turla espionage group are using a Windows backdoor called ShadowWraith that compiles and runs C"
   },
   {
-    "source": "The Hacker News",
-    "title": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
-    "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
-    "date": "2026-12-11",
-    "snippet": "Threat actors have been observed exploiting a critical security flaw in Vite, a frontend build tool and development server, to deliver a Rus"
+    "source": "BleepingComputer",
+    "title": "EVE Online data breach exposes players' real-world identities",
+    "link": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
+    "date": "2026-12-12",
+    "snippet": "Icelandic video game developer Fenris Creations warns it suffered a data breach affecting EVE Online players that allows a threat actor to l"
   },
   {
-    "source": "The Hacker News",
-    "title": "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers",
-    "link": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
-    "date": "2026-12-11",
-    "snippet": "Threat actors have been observed probing for a newly patched Microsoft HTTP.sys vulnerability called IIS2Bleed, according to Previdian. The "
+    "source": "BleepingComputer",
+    "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
+    "link": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
+    "date": "2026-12-12",
+    "snippet": "AI agents conducting security assessments of an AWS environment got sidetracked by video games, spending significant time and resources on t"
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "Mobile Apps Are on the Front Line of Financial Cybercrime",
+    "link": "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/",
+    "date": "2026-12-12",
+    "snippet": "AI is helping cybercriminals reverse-engineer mobile apps at scale to uncover credentials, API endpoints, and opportunities for fraud. Digit"
   },
   {
     "source": "BleepingComputer",
@@ -47,27 +68,6 @@
     "link": "https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days/",
     "date": "2026-12-11",
     "snippet": "Logitech Harmony users have been experiencing a widespread cloud service outage since December 9, leaving many unable to use their universal"
-  },
-  {
-    "source": "BleepingComputer",
-    "title": "Czech government shuts down IT systems to contain cyberattack",
-    "link": "https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/",
-    "date": "2026-12-11",
-    "snippet": "The Ministry of the Interior in Czechia has taken its IT systems offline as a precaution after a cyberattack described as \"very serious and "
-  },
-  {
-    "source": "BleepingComputer",
-    "title": "Unpatched critical orjson Python library flaws allow code execution",
-    "link": "https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/",
-    "date": "2026-12-11",
-    "snippet": "Multiple critical vulnerabilities in orjson, a popular Python library for processing JSON data, remain unpatched, and attackers could exploi"
-  },
-  {
-    "source": "BleepingComputer",
-    "title": "FL Studio tells users 'please update' to fix code execution flaw",
-    "link": "https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw/",
-    "date": "2026-12-11",
-    "snippet": "Image-Line is emailing FL Studio users to install an 'important' security update fixing a code execution flaw in every version from FruityLo"
   },
   {
     "source": "Krebs on Security",
