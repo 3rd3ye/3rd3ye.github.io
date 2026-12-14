@@ -1,73 +1,73 @@
 [
   {
     "source": "The Hacker News",
-    "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
-    "link": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
-    "date": "2026-12-13",
-    "snippet": "A China-nexus threat actor has been observed leveraging lures related to the August 2026 Nepal-Tibet floods to target&nbsp; Tibetan organiza"
-  },
-  {
-    "source": "BleepingComputer",
-    "title": "Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2",
-    "link": "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/",
-    "date": "2026-12-13",
-    "snippet": "Cloudflare will withdraw its 1.1.1.1 public DNS resolver from Belgium on January 2, 2027, following a court order requiring it to block acce"
+    "title": "Microsoft 365 Flaw Let Attackers Spoof Over 100 Brands and Bypass Email Authentication",
+    "link": "https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html",
+    "date": "2026-12-14",
+    "snippet": "Attackers impersonated over 100 trusted brands, including GitHub, Cisco, Accenture, Hilton, American Airlines, and UBS, in an active malicio"
   },
   {
     "source": "The Hacker News",
-    "title": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps",
-    "link": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
-    "date": "2026-12-12",
-    "snippet": "A flaw in Ledger devices can allow an attacker to derive a private key once that key has signed enough transactions, the hardware wallet mak"
+    "title": "Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown",
+    "link": "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html",
+    "date": "2026-12-14",
+    "snippet": "An international law enforcement operation dubbed Dystopia has announced the takedown of infrastructure operated by Akira, a notorious ranso"
   },
   {
     "source": "The Hacker News",
-    "title": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
-    "link": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
-    "date": "2026-12-12",
-    "snippet": "A breach of HashiCorp's HCP Terraform service affected some customers, the IBM-owned company said yesterday. It called them a \"small subset\""
+    "title": "⚡ Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+    "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html",
+    "date": "2026-12-14",
+    "snippet": "A lot of security advice boils down to checking who sent you something. This week, that wouldn't have helped much. Attackers used a plugin’s"
   },
   {
     "source": "The Hacker News",
-    "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
-    "link": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
-    "date": "2026-12-12",
-    "snippet": "Attackers using the ARTEX AI framework searched for machine keys, database credentials, and other secrets on servers they had broken into vi"
+    "title": "Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks",
+    "link": "https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html",
+    "date": "2026-12-14",
+    "snippet": "Kryptos Logic, a U.S. security company, supplied the zero-day exploits that Intellexa's Predator spyware used to break into phones from at l"
   },
   {
     "source": "The Hacker News",
-    "title": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
-    "link": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
-    "date": "2026-12-12",
-    "snippet": "Attackers suspected of belonging to Russia's Turla espionage group are using a Windows backdoor called ShadowWraith that compiles and runs C"
+    "title": "Official Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS",
+    "link": "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html",
+    "date": "2026-12-14",
+    "snippet": "Threat actors compromised \"zotero-mcp-server,\" a Python package used for connecting artificial intelligence (AI) assistants to Zotero, to de"
   },
   {
     "source": "BleepingComputer",
-    "title": "EVE Online data breach exposes players' real-world identities",
-    "link": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
-    "date": "2026-12-12",
-    "snippet": "Icelandic video game developer Fenris Creations warns it suffered a data breach affecting EVE Online players that allows a threat actor to l"
+    "title": "Hackers poison Popup Maker plugin feed to backdoor WordPress websites",
+    "link": "https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/",
+    "date": "2026-12-14",
+    "snippet": "Hackers abused the official notification feed for the Popup Maker WordPress plugin in a supply-chain attack to distribute malicious JavaScri"
   },
   {
     "source": "BleepingComputer",
-    "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
-    "link": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
-    "date": "2026-12-12",
-    "snippet": "AI agents conducting security assessments of an AWS environment got sidetracked by video games, spending significant time and resources on t"
+    "title": "Official Windows Mailbird installer compromised to push malware",
+    "link": "https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/",
+    "date": "2026-12-14",
+    "snippet": "An official installer and update packages for the Mailbird email client were modified in a supply-chain attack to deliver malware that provi"
   },
   {
     "source": "BleepingComputer",
-    "title": "Mobile Apps Are on the Front Line of Financial Cybercrime",
-    "link": "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/",
-    "date": "2026-12-12",
-    "snippet": "AI is helping cybercriminals reverse-engineer mobile apps at scale to uncover credentials, API endpoints, and opportunities for fraud. Digit"
+    "title": "Critical Python fastcore flaw unpatched 5 months after disclosure",
+    "link": "https://www.bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure/",
+    "date": "2026-12-14",
+    "snippet": "A critical vulnerability in the widely used Python library fastcore remains unpatched months after it was responsibly disclosed to the maint"
   },
   {
     "source": "BleepingComputer",
-    "title": "Ryanair data breach at payment provider impacts 500,000 passengers",
-    "link": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
-    "date": "2026-12-11",
-    "snippet": "Irish airline Ryanair has disclosed that a data breach at its third-party payment service provider, APEXX, exposed the personal information "
+    "title": "Akira ransomware disrupted in global takedown of 300 servers, domains",
+    "link": "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/",
+    "date": "2026-12-14",
+    "snippet": "An international law enforcement operation targeting the Akira ransomware gang has led to the arrest of a suspected member in Romania, the s"
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "Backup is now a security control: Building the 2027 MSP stack",
+    "link": "https://www.bleepingcomputer.com/news/security/backup-is-now-a-security-control-building-the-2027-msp-stack/",
+    "date": "2026-12-14",
+    "snippet": "Ransomware attackers are targeting backup infrastructure to destroy recovery options before encrypting systems. Kaseya explains why MSPs mus"
   },
   {
     "source": "Krebs on Security",
