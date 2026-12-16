@@ -1,24 +1,73 @@
 [
   {
     "source": "The Hacker News",
-    "title": "24-Year-Old Oracle24Shell Database Flaw Lets Attackers Run Server Commands Without a Login",
-    "link": "https://thehackernews.com/2026/12/24-year-old-oracle24shell-database-flaw.html",
+    "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
+    "link": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
     "date": "2026-12-16",
-    "snippet": "A flaw in Oracle Database allows an attacker to run operating-system commands on the server that hosts it, with network access to the databa"
+    "snippet": "A newly disclosed flaw in the Linux kernel, called Dirty Wrap, lets an unprivileged local user gain root on affected systems. A security res"
   },
   {
     "source": "The Hacker News",
-    "title": "CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks",
-    "link": "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html",
+    "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
+    "link": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
     "date": "2026-12-16",
-    "snippet": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday added two critical security flaws impacting VMware vCenter and O"
+    "snippet": "A critical flaw in Cisco Secure Firewall ASA and FTD software has been exploited in the wild, Cisco warned yesterday. Tracked as CVE-2026-13"
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself",
+    "link": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html",
+    "date": "2026-12-16",
+    "snippet": "Germany's Federal Office for Information Security (BSI) has begun displaying a warning on the screens of Android devices infected with Keena"
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens",
+    "link": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html",
+    "date": "2026-12-16",
+    "snippet": "Attackers stole live secrets from the continuous integration (CI) systems that build and ship the Julia programming language, including 4 AW"
+  },
+  {
+    "source": "The Hacker News",
+    "title": "New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection",
+    "link": "https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html",
+    "date": "2026-12-16",
+    "snippet": "Cybersecurity researchers have disclosed details of a new Rust backdoor called Pendlock that executes only on machines the operator has appr"
   },
   {
     "source": "BleepingComputer",
-    "title": "Insurance giant MetLife discloses breach of groups benefits portals",
-    "link": "https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals/",
+    "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
+    "link": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
     "date": "2026-12-16",
-    "snippet": "MetLife, one of the world's largest financial services companies, confirmed Tuesday that it was forced to take some of its systems offline a"
+    "snippet": "Cisco is warning of a maximum-severity remote code execution vulnerability in its Secure Firewall ASA and FTD software that is being activel"
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
+    "link": "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/",
+    "date": "2026-12-16",
+    "snippet": "A critical pre-authentication remote code execution (RCE) vulnerability hidden for 24 years in Oracle Database's default configuration could"
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "RandReaper UEFI data wiper poses as Windows CHKDSK while erasing drives",
+    "link": "https://www.bleepingcomputer.com/news/security/randreaper-uefi-data-wiper-poses-as-windows-chkdsk-while-erasing-drives/",
+    "date": "2026-12-16",
+    "snippet": "A Rust-based UEFI wiper named 'RandReaper' was deployed in a destructive attack against an Israeli company, designed to erase data on fixed "
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "CISA warns of critical VMware vCenter Server flaw exploited in attacks",
+    "link": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/",
+    "date": "2026-12-16",
+    "snippet": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) is warning that attackers are exploiting two critical vulnerabilities in VM"
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "The Real Challenge Isn’t the Deadline; It’s Knowing Your Exposure",
+    "link": "https://www.bleepingcomputer.com/news/security/the-real-challenge-isnt-the-deadline-its-knowing-your-exposure/",
+    "date": "2026-12-16",
+    "snippet": "As CISA's Known Exploited Vulnerabilities catalog grows, security teams face increasing pressure to quickly determine their actual exposure."
   },
   {
     "source": "Krebs on Security",
@@ -26,55 +75,6 @@
     "link": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
     "date": "2026-12-16",
     "snippet": "The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corp"
-  },
-  {
-    "source": "The Hacker News",
-    "title": "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs",
-    "link": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html",
-    "date": "2026-12-15",
-    "snippet": "Cybersecurity researchers have identified a software supply chain attack targeting the \"bex-co/bex\" repository to exfiltrate secrets through"
-  },
-  {
-    "source": "The Hacker News",
-    "title": "Flawed Signatures Let Researchers Recover 678 Bitcoin Taproot Private Keys That Held 103 BTC",
-    "link": "https://thehackernews.com/2026/12/flawed-signatures-let-researchers.html",
-    "date": "2026-12-15",
-    "snippet": "Signatures generated by unidentified signing software carried a hidden pattern that allowed researchers to work out 678 Bitcoin Taproot priv"
-  },
-  {
-    "source": "The Hacker News",
-    "title": "Apple iOS 27.3 Brings Back iCloud Private Relay Bug Exposing Real IP Addresses",
-    "link": "https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html",
-    "date": "2026-12-15",
-    "snippet": "Apple has reintroduced the iCloud Private Relay IP address leak bug with the latest release of iOS. The iPhone maker, on Monday, shipped iOS"
-  },
-  {
-    "source": "BleepingComputer",
-    "title": "Hackers breach Redsys payment gateway, 500,000 credit cards exposed",
-    "link": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/",
-    "date": "2026-12-15",
-    "snippet": "Spanish payment processor Redsys disclosed that attackers breached part of its e-commerce payment gateway, reportedly exposing data for 500,"
-  },
-  {
-    "source": "BleepingComputer",
-    "title": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
-    "link": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/",
-    "date": "2026-12-15",
-    "snippet": "Hundreds of organizations have been affected by a supply-chain attack that compromised the update infrastructure for SerDia, software used t"
-  },
-  {
-    "source": "BleepingComputer",
-    "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
-    "link": "https://www.bleepingcomputer.com/news/security/phishing-kit-hijacks-2-800-microsoft-365-accounts-in-automated-attacks/",
-    "date": "2026-12-15",
-    "snippet": "A phishing kit called Hostile Harbor has been used to automate more than 2,800 Microsoft 365 account takeovers across 265 organizations, est"
-  },
-  {
-    "source": "BleepingComputer",
-    "title": "Trend Micro discloses data breach after NemesIIS attacks",
-    "link": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/",
-    "date": "2026-12-15",
-    "snippet": "Cybersecurity company Trend Micro warns it suffered a data breach after threat actors exploited the widely targeted Microsoft IIS NemesIIS v"
   },
   {
     "source": "Krebs on Security",
