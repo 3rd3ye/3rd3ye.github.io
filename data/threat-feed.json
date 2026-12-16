@@ -1,6 +1,34 @@
 [
   {
     "source": "The Hacker News",
+    "title": "24-Year-Old Oracle24Shell Database Flaw Lets Attackers Run Server Commands Without a Login",
+    "link": "https://thehackernews.com/2026/12/24-year-old-oracle24shell-database-flaw.html",
+    "date": "2026-12-16",
+    "snippet": "A flaw in Oracle Database allows an attacker to run operating-system commands on the server that hosts it, with network access to the databa"
+  },
+  {
+    "source": "The Hacker News",
+    "title": "CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks",
+    "link": "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html",
+    "date": "2026-12-16",
+    "snippet": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday added two critical security flaws impacting VMware vCenter and O"
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "Insurance giant MetLife discloses breach of groups benefits portals",
+    "link": "https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals/",
+    "date": "2026-12-16",
+    "snippet": "MetLife, one of the world's largest financial services companies, confirmed Tuesday that it was forced to take some of its systems offline a"
+  },
+  {
+    "source": "Krebs on Security",
+    "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
+    "link": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+    "date": "2026-12-16",
+    "snippet": "The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corp"
+  },
+  {
+    "source": "The Hacker News",
     "title": "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs",
     "link": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html",
     "date": "2026-12-15",
@@ -21,23 +49,23 @@
     "snippet": "Apple has reintroduced the iCloud Private Relay IP address leak bug with the latest release of iOS. The iPhone maker, on Monday, shipped iOS"
   },
   {
-    "source": "The Hacker News",
-    "title": "2026 Cyber Threat Trends No SOC Can Afford to Ignore in 2027",
-    "link": "https://thehackernews.com/2026/12/2026-cyber-threat-trends-no-soc-can.html",
+    "source": "BleepingComputer",
+    "title": "Hackers breach Redsys payment gateway, 500,000 credit cards exposed",
+    "link": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/",
     "date": "2026-12-15",
-    "snippet": "By Q4 2026, EvilTokens and Forg365 accounted for 38.8% of tracked phishing detections in ANY.RUN’s data. Loaders also overtook infostealers "
+    "snippet": "Spanish payment processor Redsys disclosed that attackers breached part of its e-commerce payment gateway, reportedly exposing data for 500,"
   },
   {
-    "source": "The Hacker News",
-    "title": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
-    "link": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
+    "source": "BleepingComputer",
+    "title": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
+    "link": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/",
     "date": "2026-12-15",
-    "snippet": "An agentic threat actor is exploiting a newly patched critical security flaw impacting Citrix NetScaler Service Virtual Machine (SVM), accor"
+    "snippet": "Hundreds of organizations have been affected by a supply-chain attack that compromised the update infrastructure for SerDia, software used t"
   },
   {
     "source": "BleepingComputer",
     "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
-    "link": "https://www.bleepingcomputer.com/news/security/hostile-harbor-phishing-kit-hijacks-microsoft-365-accounts-in-seconds/",
+    "link": "https://www.bleepingcomputer.com/news/security/phishing-kit-hijacks-2-800-microsoft-365-accounts-in-automated-attacks/",
     "date": "2026-12-15",
     "snippet": "A phishing kit called Hostile Harbor has been used to automate more than 2,800 Microsoft 365 account takeovers across 265 organizations, est"
   },
@@ -49,38 +77,10 @@
     "snippet": "Cybersecurity company Trend Micro warns it suffered a data breach after threat actors exploited the widely targeted Microsoft IIS NemesIIS v"
   },
   {
-    "source": "BleepingComputer",
-    "title": "Cloud security: Credentials can be rotated, but trust can't",
-    "link": "https://www.bleepingcomputer.com/news/security/cloud-security-credentials-can-be-rotated-but-trust-cant/",
-    "date": "2026-12-15",
-    "snippet": "The HCP Terraform security incident highlights the risks of cloud environments that trust external CI/CD platforms to issue credentials. Tok"
-  },
-  {
-    "source": "BleepingComputer",
-    "title": "Woolworths reports $180 million sales loss after cyberattacks",
-    "link": "https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/",
-    "date": "2026-12-15",
-    "snippet": "Australian retail giant Woolworths reported $180 million in sales losses after a cyberattack forced it to shut down online shopping last wee"
-  },
-  {
-    "source": "BleepingComputer",
-    "title": "Microsoft warns of freezes, performance issues on PCs without TPM",
-    "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-of-performance-issues-after-november-windows-updates/",
-    "date": "2026-12-15",
-    "snippet": "Microsoft warned customers on Monday that systems without a Trusted Platform Module (TPM) 2.0 may experience performance issues and freezes "
-  },
-  {
     "source": "Krebs on Security",
     "title": "Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model",
     "link": "https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/",
     "date": "2026-12-11",
     "snippet": "Cryptomus, a cybercrime-friendly cryptocurrency exchange recently sanctioned by the United Kingdom for processing billions of dollars in tra"
-  },
-  {
-    "source": "Krebs on Security",
-    "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
-    "link": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
-    "date": "2026-12-09",
-    "snippet": "Microsoft today released updates to plug more than 1,300 security holes in Windows and related software, the second-largest Patch Tuesday ev"
   }
 ]
