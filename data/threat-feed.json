@@ -1,5 +1,12 @@
 [
   {
+    "source": "BleepingComputer",
+    "title": "US Justice Department confirms cyberattack amid AI hacking wave",
+    "link": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
+    "date": "2026-12-17",
+    "snippet": "The U.S. Department of Justice (DOJ) is investigating a data breach after hackers compromised its emergency communications system in an AI-p"
+  },
+  {
     "source": "The Hacker News",
     "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
     "link": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
@@ -36,38 +43,31 @@
   },
   {
     "source": "BleepingComputer",
-    "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
-    "link": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
+    "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
+    "link": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
     "date": "2026-12-16",
-    "snippet": "Cisco is warning of a maximum-severity remote code execution vulnerability in its Secure Firewall ASA and FTD software that is being activel"
+    "snippet": "Luxury Swiss watchmaker OMEGA disclosed that hackers exploited a vulnerability in a third-party component to access customers' personal data"
   },
   {
     "source": "BleepingComputer",
-    "title": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
-    "link": "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/",
+    "title": "Hostelworld data breach exposes guest bookings, contact details",
+    "link": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
     "date": "2026-12-16",
-    "snippet": "A critical pre-authentication remote code execution (RCE) vulnerability hidden for 24 years in Oracle Database's default configuration could"
+    "snippet": "Online booking platform Hostelworld is notifying customers about a data breach in which attackers exploited a vulnerability in its IT system"
   },
   {
     "source": "BleepingComputer",
-    "title": "RandReaper UEFI data wiper poses as Windows CHKDSK while erasing drives",
-    "link": "https://www.bleepingcomputer.com/news/security/randreaper-uefi-data-wiper-poses-as-windows-chkdsk-while-erasing-drives/",
+    "title": "Resy dining reservation service taken offline after security incident",
+    "link": "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/",
     "date": "2026-12-16",
-    "snippet": "A Rust-based UEFI wiper named 'RandReaper' was deployed in a destructive attack against an Israeli company, designed to erase data on fixed "
+    "snippet": "Resy has confirmed it's investigating suspicious activity on its systems that knocked its restaurant booking service offline for more than s"
   },
   {
     "source": "BleepingComputer",
-    "title": "CISA warns of critical VMware vCenter Server flaw exploited in attacks",
-    "link": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/",
+    "title": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
+    "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
     "date": "2026-12-16",
-    "snippet": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) is warning that attackers are exploiting two critical vulnerabilities in VM"
-  },
-  {
-    "source": "BleepingComputer",
-    "title": "The Real Challenge Isn’t the Deadline; It’s Knowing Your Exposure",
-    "link": "https://www.bleepingcomputer.com/news/security/the-real-challenge-isnt-the-deadline-its-knowing-your-exposure/",
-    "date": "2026-12-16",
-    "snippet": "As CISA's Known Exploited Vulnerabilities catalog grows, security teams face increasing pressure to quickly determine their actual exposure."
+    "snippet": "Hackers are exploiting a critical Fortinet FortiWeb authentication bypass vulnerability to create backdoor administrator accounts, steal dev"
   },
   {
     "source": "Krebs on Security",
