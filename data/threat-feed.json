@@ -1,73 +1,73 @@
 [
   {
     "source": "The Hacker News",
-    "title": "To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17",
-    "link": "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html",
+    "title": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
+    "link": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
     "date": "2026-12-17",
-    "snippet": "The maintainer of the PHP programming language issued an advisory on Wednesday announcing an upcoming critical security release. The securit"
+    "snippet": "A critical flaw in the JSON.parse() function built into Node.js 26 lets a remote attacker who can send JSON to an application crash it, no l"
   },
   {
     "source": "The Hacker News",
-    "title": "Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs",
-    "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html",
+    "title": "ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories",
+    "link": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
     "date": "2026-12-17",
-    "snippet": "Attackers have exploited a critical flaw in Barracuda Email Security Gateway (ESG) appliances to gain root access, install persistent malici"
+    "snippet": "How much work does a hacker actually have to do these days? Less than you might think. Taking over an account can be a matter of seconds. Fi"
   },
   {
     "source": "The Hacker News",
-    "title": "Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing",
-    "link": "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html",
+    "title": "PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module",
+    "link": "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html",
     "date": "2026-12-17",
-    "snippet": "Cybersecurity researchers have disclosed details of an espionage-motivated threat cluster called TA393 that mainly singles out government, i"
+    "snippet": "The PHP development team has fixed 15 security flaws across all supported versions of the language, five of them rated critical. Two of the "
   },
   {
     "source": "The Hacker News",
-    "title": "Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools",
-    "link": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html",
+    "title": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
+    "link": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
     "date": "2026-12-17",
-    "snippet": "Hackers broke into a U.S. Justice Department system used to send emergency alerts to federal personnel, according to security researchers an"
+    "snippet": "Cybersecurity researchers have disclosed details of a new software supply chain attack vector that enables attackers to potentially deliver "
   },
   {
     "source": "The Hacker News",
-    "title": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
-    "link": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
+    "title": "AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical",
+    "link": "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html",
     "date": "2026-12-17",
-    "snippet": "Attackers are exploiting a critical vulnerability in Drupal's core JSON:API module that can expose restricted site data, the Drupal security"
+    "snippet": "A new algorithm for breaking elliptic curve cryptography, the signature math that secures Bitcoin, Ethereum, and much else online, went publ"
   },
   {
     "source": "BleepingComputer",
-    "title": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
-    "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/",
+    "title": "Booking.com warns of third-party breach exposing ID verification data",
+    "link": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
     "date": "2026-12-17",
-    "snippet": "Microsoft warned customers on Wednesday that attackers are now exploiting a high-severity flaw recently patched in the Windows HTTP.sys kern"
+    "snippet": "Booking.com is warning about a data breach at a third-party identity verification service provider that exposed potentially sensitive person"
   },
   {
     "source": "BleepingComputer",
-    "title": "New GhostBroker Android malware uses 133 exploits to root devices",
-    "link": "https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/",
+    "title": "Redis suffers security breach exposing customer database backups",
+    "link": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
     "date": "2026-12-17",
-    "snippet": "A new Android malware called GhostBroker, distributed through a fraudulent investment platform, is packing more than 100 exploits to root de"
+    "snippet": "Redis has disclosed a security incident in which attackers gained unauthorized access to its development and software release infrastructure"
   },
   {
     "source": "BleepingComputer",
-    "title": "US Justice Department confirms cyberattack amid AI hacking wave",
-    "link": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
+    "title": "Germany sends Android device alerts to Keenadu malware victims",
+    "link": "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/",
     "date": "2026-12-17",
-    "snippet": "The U.S. Department of Justice (DOJ) is investigating a data breach after hackers compromised its emergency communications system in an AI-p"
+    "snippet": "Germany's Federal Office for Information Security (BSI) has sinkholed the Keenadu Android backdoor communications and is using the malware i"
   },
   {
     "source": "BleepingComputer",
-    "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
-    "link": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
-    "date": "2026-12-16",
-    "snippet": "Luxury Swiss watchmaker OMEGA disclosed that hackers exploited a vulnerability in a third-party component to access customers' personal data"
+    "title": "PHP fixes two critical RCE flaws in Apache mod_php",
+    "link": "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/",
+    "date": "2026-12-17",
+    "snippet": "The PHP development team has released security updates for multiple vulnerabilities, including two critical flaws that could allow unauthent"
   },
   {
     "source": "BleepingComputer",
-    "title": "Hostelworld data breach exposes guest bookings, contact details",
-    "link": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
-    "date": "2026-12-16",
-    "snippet": "Online booking platform Hostelworld is notifying customers about a data breach in which attackers exploited a vulnerability in its IT system"
+    "title": "FTC seeks $1 billion Google settlement over children’s Gemini privacy",
+    "link": "https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/",
+    "date": "2026-12-17",
+    "snippet": "The Federal Trade Commission (FTC) is seeking a $1 billion settlement with Google over charges that it violated the Children's Online Privac"
   },
   {
     "source": "Krebs on Security",
