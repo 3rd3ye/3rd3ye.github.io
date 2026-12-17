@@ -1,45 +1,59 @@
 [
   {
+    "source": "The Hacker News",
+    "title": "To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17",
+    "link": "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html",
+    "date": "2026-12-17",
+    "snippet": "The maintainer of the PHP programming language issued an advisory on Wednesday announcing an upcoming critical security release. The securit"
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs",
+    "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html",
+    "date": "2026-12-17",
+    "snippet": "Attackers have exploited a critical flaw in Barracuda Email Security Gateway (ESG) appliances to gain root access, install persistent malici"
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing",
+    "link": "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html",
+    "date": "2026-12-17",
+    "snippet": "Cybersecurity researchers have disclosed details of an espionage-motivated threat cluster called TA393 that mainly singles out government, i"
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools",
+    "link": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html",
+    "date": "2026-12-17",
+    "snippet": "Hackers broke into a U.S. Justice Department system used to send emergency alerts to federal personnel, according to security researchers an"
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
+    "link": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
+    "date": "2026-12-17",
+    "snippet": "Attackers are exploiting a critical vulnerability in Drupal's core JSON:API module that can expose restricted site data, the Drupal security"
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
+    "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/",
+    "date": "2026-12-17",
+    "snippet": "Microsoft warned customers on Wednesday that attackers are now exploiting a high-severity flaw recently patched in the Windows HTTP.sys kern"
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "New GhostBroker Android malware uses 133 exploits to root devices",
+    "link": "https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/",
+    "date": "2026-12-17",
+    "snippet": "A new Android malware called GhostBroker, distributed through a fraudulent investment platform, is packing more than 100 exploits to root de"
+  },
+  {
     "source": "BleepingComputer",
     "title": "US Justice Department confirms cyberattack amid AI hacking wave",
     "link": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
     "date": "2026-12-17",
     "snippet": "The U.S. Department of Justice (DOJ) is investigating a data breach after hackers compromised its emergency communications system in an AI-p"
-  },
-  {
-    "source": "The Hacker News",
-    "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
-    "link": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
-    "date": "2026-12-16",
-    "snippet": "A newly disclosed flaw in the Linux kernel, called Dirty Wrap, lets an unprivileged local user gain root on affected systems. A security res"
-  },
-  {
-    "source": "The Hacker News",
-    "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
-    "link": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
-    "date": "2026-12-16",
-    "snippet": "A critical flaw in Cisco Secure Firewall ASA and FTD software has been exploited in the wild, Cisco warned yesterday. Tracked as CVE-2026-13"
-  },
-  {
-    "source": "The Hacker News",
-    "title": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself",
-    "link": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html",
-    "date": "2026-12-16",
-    "snippet": "Germany's Federal Office for Information Security (BSI) has begun displaying a warning on the screens of Android devices infected with Keena"
-  },
-  {
-    "source": "The Hacker News",
-    "title": "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens",
-    "link": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html",
-    "date": "2026-12-16",
-    "snippet": "Attackers stole live secrets from the continuous integration (CI) systems that build and ship the Julia programming language, including 4 AW"
-  },
-  {
-    "source": "The Hacker News",
-    "title": "New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection",
-    "link": "https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html",
-    "date": "2026-12-16",
-    "snippet": "Cybersecurity researchers have disclosed details of a new Rust backdoor called Pendlock that executes only on machines the operator has appr"
   },
   {
     "source": "BleepingComputer",
@@ -54,20 +68,6 @@
     "link": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
     "date": "2026-12-16",
     "snippet": "Online booking platform Hostelworld is notifying customers about a data breach in which attackers exploited a vulnerability in its IT system"
-  },
-  {
-    "source": "BleepingComputer",
-    "title": "Resy dining reservation service taken offline after security incident",
-    "link": "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/",
-    "date": "2026-12-16",
-    "snippet": "Resy has confirmed it's investigating suspicious activity on its systems that knocked its restaurant booking service offline for more than s"
-  },
-  {
-    "source": "BleepingComputer",
-    "title": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
-    "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
-    "date": "2026-12-16",
-    "snippet": "Hackers are exploiting a critical Fortinet FortiWeb authentication bypass vulnerability to create backdoor administrator accounts, steal dev"
   },
   {
     "source": "Krebs on Security",
