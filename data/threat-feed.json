@@ -1,6 +1,20 @@
 [
   {
     "source": "The Hacker News",
+    "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
+    "link": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
+    "date": "2026-12-18",
+    "snippet": "ClickFix social engineering lures served on compromised WordPress sites and delivered via the KongTuke traffic distribution system (TDS) are"
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
+    "link": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
+    "date": "2026-12-18",
+    "snippet": "Mitel on Thursday confirmed that threat actors are exploiting eight vulnerabilities in MiCollab and MiVoice Business Solution Virtual Instan"
+  },
+  {
+    "source": "The Hacker News",
     "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
     "link": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
     "date": "2026-12-18",
@@ -21,18 +35,25 @@
     "snippet": "Security teams test their firewalls, EDR systems, and email gateways on a schedule, because experience has taught them that a configured con"
   },
   {
-    "source": "The Hacker News",
-    "title": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
-    "link": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html",
+    "source": "BleepingComputer",
+    "title": "FreshBooks takes accounting platform offline after security threat",
+    "link": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
     "date": "2026-12-18",
-    "snippet": "The Apache Software Foundation has fixed 39 security flaws in Apache Traffic Server, an open-source caching proxy that sits in front of webs"
+    "snippet": "Cloud-based accounting and invoicing platform FreshBooks took its systems offline on Thursday after detecting a security threat, leaving cus"
   },
   {
-    "source": "The Hacker News",
-    "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
-    "link": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
+    "source": "BleepingComputer",
+    "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
+    "link": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
     "date": "2026-12-18",
-    "snippet": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has added three security flaws impacting Ping Identity PingAM, Barracuda Em"
+    "snippet": "Two major Polish energy firms, Orlen and Tauron, have been hit by cyberattacks that disrupted operations and may have compromised data. [..."
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "Side-channel attack could leak 1Password vault data to any site",
+    "link": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
+    "date": "2026-12-18",
+    "snippet": "A vulnerability in the 1Password browser extension, in its default configuration, could leak email addresses, users' names, and credit card "
   },
   {
     "source": "BleepingComputer",
@@ -47,27 +68,6 @@
     "link": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
     "date": "2026-12-18",
     "snippet": "Barracuda Networks has released security patches to fix an Email Security Gateway (ESG) vulnerability exploited in command injection attacks"
-  },
-  {
-    "source": "BleepingComputer",
-    "title": "Deloitte data breach exposed info of nearly 390,000 employees",
-    "link": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
-    "date": "2026-12-18",
-    "snippet": "Deloitte, one of the world's largest accounting firms, revealed earlier this week that attackers stole the payroll data of nearly 390,000 em"
-  },
-  {
-    "source": "BleepingComputer",
-    "title": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
-    "link": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
-    "date": "2026-12-18",
-    "snippet": "SonicWall warned customers that attackers are targeting a critical SMA1000 authentication bypass vulnerability patched on Thursday. [...]"
-  },
-  {
-    "source": "BleepingComputer",
-    "title": "1Password links November security breach to fake job interview",
-    "link": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
-    "date": "2026-12-18",
-    "snippet": "1Password says that attackers who stole customer data in a November breach first infected a 1Password developer's personal computer with mal"
   },
   {
     "source": "Krebs on Security",
