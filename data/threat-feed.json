@@ -1,6 +1,27 @@
 [
   {
     "source": "The Hacker News",
+    "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
+    "link": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
+    "date": "2026-12-18",
+    "snippet": "Flaws in the LiteLLM proxy could let a caller with any valid key take full administrative control of the gateway and read the secrets it hol"
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors",
+    "link": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html",
+    "date": "2026-12-18",
+    "snippet": "A suspected Iranian cyber espionage campaign has leveraged fake Atlantic Council and CBS News pages to host macOS and Windows backdoors, acc"
+  },
+  {
+    "source": "The Hacker News",
+    "title": "How to Prove Your AI Guardrails Stop Real Attacks",
+    "link": "https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html",
+    "date": "2026-12-18",
+    "snippet": "Security teams test their firewalls, EDR systems, and email gateways on a schedule, because experience has taught them that a configured con"
+  },
+  {
+    "source": "The Hacker News",
     "title": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
     "link": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html",
     "date": "2026-12-18",
@@ -14,25 +35,11 @@
     "snippet": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has added three security flaws impacting Ping Identity PingAM, Barracuda Em"
   },
   {
-    "source": "The Hacker News",
-    "title": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
-    "link": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
+    "source": "BleepingComputer",
+    "title": "Chatbots Are Your Frontline and Your Biggest Risk",
+    "link": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/",
     "date": "2026-12-18",
-    "snippet": "An attacker used a stolen developer token to push unreviewed code to one of 1Password's production services and download customer account re"
-  },
-  {
-    "source": "The Hacker News",
-    "title": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
-    "link": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
-    "date": "2026-12-18",
-    "snippet": "Attackers have used two more flaws in the Acronis Backup plugin for cPanel &amp; WHM in \"limited, targeted attacks,\" Acronis, the backup and"
-  },
-  {
-    "source": "The Hacker News",
-    "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
-    "link": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
-    "date": "2026-12-18",
-    "snippet": "ServiceNow has shipped updates to fix three security flaws in the ServiceNow AI Platform, including one critical-rated flaw that could allow"
+    "snippet": "AI chatbots can violate company policies, disclose sensitive information, and create regulatory risks even when interacting with well-intent"
   },
   {
     "source": "BleepingComputer",
@@ -61,13 +68,6 @@
     "link": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
     "date": "2026-12-18",
     "snippet": "1Password says that attackers who stole customer data in a November breach first infected a 1Password developer's personal computer with mal"
-  },
-  {
-    "source": "BleepingComputer",
-    "title": "Booking.com warns of third-party breach exposing ID verification data",
-    "link": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
-    "date": "2026-12-17",
-    "snippet": "Booking.com is warning about a data breach at a third-party identity verification service provider that exposed potentially sensitive person"
   },
   {
     "source": "Krebs on Security",
