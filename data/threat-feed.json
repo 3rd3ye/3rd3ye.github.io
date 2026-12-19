@@ -22,8 +22,8 @@
   },
   {
     "source": "BleepingComputer",
-    "title": "GitHub 'fixes' in OpenAI Codex, Claude Code bug reports push malware",
-    "link": "https://www.bleepingcomputer.com/news/security/github-fixes-in-openai-codex-claude-code-bug-reports-push-malware/",
+    "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
+    "link": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
     "date": "2026-12-19",
     "snippet": "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs m"
   },
@@ -32,7 +32,7 @@
     "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
     "link": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
     "date": "2026-12-19",
-    "snippet": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 200onat its online store, Konami St"
+    "snippet": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 2003 on its online store, Konami St"
   },
   {
     "source": "The Hacker News",
