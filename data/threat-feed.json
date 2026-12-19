@@ -21,6 +21,20 @@
     "snippet": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA), on Friday, added two high-severity security vulnerabilities impacting impa"
   },
   {
+    "source": "BleepingComputer",
+    "title": "GitHub 'fixes' in OpenAI Codex, Claude Code bug reports push malware",
+    "link": "https://www.bleepingcomputer.com/news/security/github-fixes-in-openai-codex-claude-code-bug-reports-push-malware/",
+    "date": "2026-12-19",
+    "snippet": "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs m"
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
+    "link": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
+    "date": "2026-12-19",
+    "snippet": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 200onat its online store, Konami St"
+  },
+  {
     "source": "The Hacker News",
     "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
     "link": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
@@ -54,20 +68,6 @@
     "link": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
     "date": "2026-12-18",
     "snippet": "Two major Polish energy firms, Orlen and Tauron, have been hit by cyberattacks that disrupted operations and may have compromised data. [..."
-  },
-  {
-    "source": "BleepingComputer",
-    "title": "Side-channel attack could leak 1Password vault data to any site",
-    "link": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
-    "date": "2026-12-18",
-    "snippet": "A vulnerability in the 1Password browser extension, in its default configuration, could leak email addresses, users' names, and credit card "
-  },
-  {
-    "source": "BleepingComputer",
-    "title": "Chatbots Are Your Frontline and Your Biggest Risk",
-    "link": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/",
-    "date": "2026-12-18",
-    "snippet": "AI chatbots can violate company policies, disclose sensitive information, and create regulatory risks even when interacting with well-intent"
   },
   {
     "source": "Krebs on Security",
