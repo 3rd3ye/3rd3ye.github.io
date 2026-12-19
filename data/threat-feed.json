@@ -36,6 +36,13 @@
   },
   {
     "source": "BleepingComputer",
+    "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
+    "link": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
+    "date": "2026-12-18",
+    "snippet": "Clinical laboratory giant Quest Diagnostics has confirmed that a data breach disclosed in October has exposed the personal and medical infor"
+  },
+  {
+    "source": "BleepingComputer",
     "title": "FreshBooks takes accounting platform offline after security threat",
     "link": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
     "date": "2026-12-18",
@@ -61,13 +68,6 @@
     "link": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/",
     "date": "2026-12-18",
     "snippet": "AI chatbots can violate company policies, disclose sensitive information, and create regulatory risks even when interacting with well-intent"
-  },
-  {
-    "source": "BleepingComputer",
-    "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
-    "link": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
-    "date": "2026-12-18",
-    "snippet": "Barracuda Networks has released security patches to fix an Email Security Gateway (ESG) vulnerability exploited in command injection attacks"
   },
   {
     "source": "Krebs on Security",
