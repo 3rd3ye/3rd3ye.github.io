@@ -1,5 +1,12 @@
 [
   {
+    "source": "BleepingComputer",
+    "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
+    "link": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
+    "date": "2026-12-20",
+    "snippet": "A hacker has been sentenced to 100 months in prison for working with a Russian state-sponsored attack group to breach and disrupt systems at"
+  },
+  {
     "source": "The Hacker News",
     "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
     "link": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
@@ -61,13 +68,6 @@
     "link": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
     "date": "2026-12-18",
     "snippet": "Cloud-based accounting and invoicing platform FreshBooks took its systems offline on Thursday after detecting a security threat, leaving cus"
-  },
-  {
-    "source": "BleepingComputer",
-    "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
-    "link": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
-    "date": "2026-12-18",
-    "snippet": "Two major Polish energy firms, Orlen and Tauron, have been hit by cyberattacks that disrupted operations and may have compromised data. [..."
   },
   {
     "source": "Krebs on Security",
