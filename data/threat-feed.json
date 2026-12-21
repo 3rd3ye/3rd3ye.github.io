@@ -1,5 +1,61 @@
 [
   {
+    "source": "The Hacker News",
+    "title": "Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
+    "link": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
+    "date": "2026-12-21",
+    "snippet": "Thousands of fake skills for AI coding agents have flooded skills.sh, a skill directory credited to Vercel, software supply chain security c"
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests",
+    "link": "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html",
+    "date": "2026-12-21",
+    "snippet": "Pull requests that nobody merged ran attacker code in the builds of Gemini CLI, Genesis, tRPC, and other open-source projects late last week"
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Investment Scam Spreads Android Rooting and iOS Malware Targeting 150+ Crypto Wallet Apps",
+    "link": "https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html",
+    "date": "2026-12-21",
+    "snippet": "Cybersecurity researchers have disclosed details of two different mobile malware families that are distributed through a fraudulent online i"
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Your Post-Quantum Migration Needs Five Deadlines",
+    "link": "https://thehackernews.com/2026/12/your-post-quantum-migration-needs-five.html",
+    "date": "2026-12-21",
+    "snippet": "Your post-quantum deadline is not 2030. NIST says it will set an earlier date, and Chrome has already set one for March 15, 2027. Both moves"
+  },
+  {
+    "source": "The Hacker News",
+    "title": "FBI Exposes North Korea-Linked Fake Blockchain Firm Linked to $6.3 Billion Binance Heist",
+    "link": "https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html",
+    "date": "2026-12-21",
+    "snippet": "The U.S. Federal Bureau of Investigation (FBI) is warning of a malicious social engineering campaign orchestrated by the North Korea-linked "
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "Nestlé data breach exposed information of 1 million accounts",
+    "link": "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/",
+    "date": "2026-12-21",
+    "snippet": "Breach notification service Have I Been Pwned (HIBP) says attackers who breached the systems of Swiss food and beverage giant Nestlé stole t"
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "European railway operator Eurostar discloses data breach",
+    "link": "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/",
+    "date": "2026-12-21",
+    "snippet": "Eurostar, the operator of the largest high-speed rail network in Western Europe, disclosed a data breach after hackers stole the information"
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "Critical Keycloak flaw reportedly exploited to hijack accounts",
+    "link": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
+    "date": "2026-12-21",
+    "snippet": "A critical Keycloak authentication bypass vulnerability is reportedly being exploited in attacks, allowing threat actors to take over user a"
+  },
+  {
     "source": "BleepingComputer",
     "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
     "link": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
@@ -7,67 +63,11 @@
     "snippet": "A hacker has been sentenced to 100 months in prison for working with a Russian state-sponsored attack group to breach and disrupt systems at"
   },
   {
-    "source": "The Hacker News",
-    "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
-    "link": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
-    "date": "2026-12-19",
-    "snippet": "A critical flaw in the Linux kernel's TCP code has been triggered over a single ordinary TCP connection, in a lab test that Google Project Z"
-  },
-  {
-    "source": "The Hacker News",
-    "title": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA",
-    "link": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
-    "date": "2026-12-19",
-    "snippet": "Meta is introducing a new optional feature called Interests to its Muse artificial intelligence (AI) agent that lets it share users' interes"
-  },
-  {
-    "source": "The Hacker News",
-    "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
-    "link": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
-    "date": "2026-12-19",
-    "snippet": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA), on Friday, added two high-severity security vulnerabilities impacting impa"
-  },
-  {
     "source": "BleepingComputer",
     "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
     "link": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
     "date": "2026-12-19",
     "snippet": "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs m"
-  },
-  {
-    "source": "BleepingComputer",
-    "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
-    "link": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
-    "date": "2026-12-19",
-    "snippet": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 2003 on its online store, Konami St"
-  },
-  {
-    "source": "The Hacker News",
-    "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
-    "link": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
-    "date": "2026-12-18",
-    "snippet": "ClickFix social engineering lures served on compromised WordPress sites and delivered via the KongTuke traffic distribution system (TDS) are"
-  },
-  {
-    "source": "The Hacker News",
-    "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
-    "link": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
-    "date": "2026-12-18",
-    "snippet": "Mitel on Thursday confirmed that threat actors are exploiting eight vulnerabilities in MiCollab and MiVoice Business Solution Virtual Instan"
-  },
-  {
-    "source": "BleepingComputer",
-    "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
-    "link": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
-    "date": "2026-12-18",
-    "snippet": "Clinical laboratory giant Quest Diagnostics has confirmed that a data breach disclosed in October has exposed the personal and medical infor"
-  },
-  {
-    "source": "BleepingComputer",
-    "title": "FreshBooks takes accounting platform offline after security threat",
-    "link": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
-    "date": "2026-12-18",
-    "snippet": "Cloud-based accounting and invoicing platform FreshBooks took its systems offline on Thursday after detecting a security threat, leaving cus"
   },
   {
     "source": "Krebs on Security",
