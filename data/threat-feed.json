@@ -1,6 +1,27 @@
 [
   {
     "source": "The Hacker News",
+    "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
+    "link": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
+    "date": "2026-12-22",
+    "snippet": "Apple on Monday released a new version of iOS and iPadOS to address a security flaw that it said may have been exploited in sophisticated at"
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign",
+    "link": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
+    "date": "2026-12-22",
+    "snippet": "Microsoft on Monday disclosed details of an artificial intelligence (AI)-assisted campaign that has targeted Ivanti's service principals and"
+  },
+  {
+    "source": "The Hacker News",
+    "title": "ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants",
+    "link": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html",
+    "date": "2026-12-22",
+    "snippet": "Marketing automation platform Click (formerly ClickDimensions) has taken its service offline amid reports of \"unauthorized abuse\" of custome"
+  },
+  {
+    "source": "The Hacker News",
     "title": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
     "link": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
     "date": "2026-12-21",
@@ -12,27 +33,6 @@
     "link": "https://thehackernews.com/2026/12/shinyhunters-suspect-accused-of.html",
     "date": "2026-12-21",
     "snippet": "A suspected ShinyHunters hacker tried to have two people killed, Dutch prosecutors said in court today: a researcher who investigated the da"
-  },
-  {
-    "source": "The Hacker News",
-    "title": "Researcher Chains RCS Attachment Flaw to Zero-Click Code Execution in Google Messages",
-    "link": "https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html",
-    "date": "2026-12-21",
-    "snippet": "A flaw in Google Messages could let an attacker run code inside the app on an Android phone through RCS messages, without the phone's owner "
-  },
-  {
-    "source": "The Hacker News",
-    "title": "Suspected Silver Fox Hackers Target Belarus With ValleyRAT in Telegram Phishing Attacks",
-    "link": "https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html",
-    "date": "2026-12-21",
-    "snippet": "A threat actor known for primarily attacking Asian countries and Russia has been observed targeting Belarus, suggesting a possible expansion"
-  },
-  {
-    "source": "The Hacker News",
-    "title": "⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
-    "link": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html",
-    "date": "2026-12-21",
-    "snippet": "Somewhere in an old database, a security bug survived for 24 years. That's a long time for something nobody wants to find. And now that it's"
   },
   {
     "source": "BleepingComputer",
