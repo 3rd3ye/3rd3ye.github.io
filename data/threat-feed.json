@@ -1,38 +1,52 @@
 [
   {
     "source": "The Hacker News",
+    "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
+    "link": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
+    "date": "2026-12-24",
+    "snippet": "Cybersecurity researchers have disclosed details of a coordinated campaign that's abusing Hugging Face repositories to devise various ways t"
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
+    "link": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
+    "date": "2026-12-24",
+    "snippet": "Multiple security vulnerabilities impacting Trellix HX appliances have come under active exploitation, European cybersecurity agencies have "
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
+    "link": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
+    "date": "2026-12-24",
+    "snippet": "Windows 11 and Windows Server carry an unpatched flaw in SMB signing, the protection meant to stop file-sharing traffic from being tampered "
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
+    "link": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
+    "date": "2026-12-24",
+    "snippet": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added four vulnerabilities impacting Six Apart Movable Type an"
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
+    "link": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
+    "date": "2026-12-24",
+    "snippet": "Microsoft warned customers of an unpatched flaw in the Server Message Block (SMB) network file-sharing protocol that can let attackers read,"
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "MongoDB warns of critical flaw enabling admin password resets",
+    "link": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
+    "date": "2026-12-24",
+    "snippet": "MongoDB warned of a critical Ops Manager vulnerability that could let attackers reset the Global Owner account password and gain full admin "
+  },
+  {
+    "source": "The Hacker News",
     "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
     "link": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
     "date": "2026-12-23",
     "snippet": "Anthropic on Tuesday released an updated version of its OSS Scanner tool, stating open-source maintainers fixed 21,337 vulnerabilities repor"
-  },
-  {
-    "source": "The Hacker News",
-    "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
-    "link": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
-    "date": "2026-12-23",
-    "snippet": "Cybersecurity researchers have disclosed details of a large WhatsApp account-theft operation targeting small and medium businesses in the As"
-  },
-  {
-    "source": "The Hacker News",
-    "title": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
-    "link": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
-    "date": "2026-12-23",
-    "snippet": "A critical flaw in MongoDB Ops Manager lets an attacker without a login set the password of another local user account, including the Global"
-  },
-  {
-    "source": "The Hacker News",
-    "title": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code",
-    "link": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html",
-    "date": "2026-12-23",
-    "snippet": "Grafana Labs has patched a critical vulnerability in Grafana, its monitoring and dashboard software, that could crash a server and \"could be"
-  },
-  {
-    "source": "The Hacker News",
-    "title": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware",
-    "link": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
-    "date": "2026-12-23",
-    "snippet": "Cybersecurity researchers have disclosed details of a campaign in which a Russian-language operator used an artificial intelligence (AI)-pow"
   },
   {
     "source": "BleepingComputer",
@@ -54,20 +68,6 @@
     "link": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
     "date": "2026-12-23",
     "snippet": "The World Wide Web Consortium (W3C) disclosed a security breach that exposed account credentials, internal databases, emails, confidential d"
-  },
-  {
-    "source": "BleepingComputer",
-    "title": "DigiCert, Barnes &amp; Noble sites compromised to steal credit cards",
-    "link": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
-    "date": "2026-12-23",
-    "snippet": "Hackers compromised third-party scripts used by companies including DigiCert and Barnes & Noble, planting malicious code that stole payment "
-  },
-  {
-    "source": "BleepingComputer",
-    "title": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
-    "link": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/",
-    "date": "2026-12-23",
-    "snippet": "Eclypsium's December InfraTrust report warns of attacks targeting network appliances from Fortinet, F5, Cisco, and Palo Alto Networks, as th"
   },
   {
     "source": "Krebs on Security",
