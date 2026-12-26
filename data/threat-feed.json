@@ -14,6 +14,27 @@
     "snippet": "Australian fashion retailer Supré has disclosed that more than 32,000 customers may have had their credit card information stolen by threat "
   },
   {
+    "source": "BleepingComputer",
+    "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
+    "link": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+    "date": "2026-12-26",
+    "snippet": "Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forc"
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
+    "link": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
+    "date": "2026-12-26",
+    "snippet": "Cryptocurrency exchange Coinbase has confirmed that threat actors exploited a vulnerability in its platform on Christmas Day to steal corpor"
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
+    "link": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
+    "date": "2026-12-26",
+    "snippet": "Kali Linux released version 2026.4, its final update of the year, introducing five new hacking tools, the GNOME 51 desktop environment, nume"
+  },
+  {
     "source": "The Hacker News",
     "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
     "link": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
@@ -47,27 +68,6 @@
     "link": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
     "date": "2026-12-24",
     "snippet": "Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating"
-  },
-  {
-    "source": "BleepingComputer",
-    "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
-    "link": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
-    "date": "2026-12-24",
-    "snippet": "KFC Japan disclosed that hackers breached a third-party cloud-based data analytics service used by the company, exposing personal informatio"
-  },
-  {
-    "source": "BleepingComputer",
-    "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
-    "link": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
-    "date": "2026-12-24",
-    "snippet": "Printing software company PaperCut is warning that hackers are using AI tools to exploit complex chains of vulnerabilities in internet-facin"
-  },
-  {
-    "source": "BleepingComputer",
-    "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
-    "link": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
-    "date": "2026-12-24",
-    "snippet": "Microsoft warned customers of an unpatched flaw in the Server Message Block (SMB) network file-sharing protocol that can let attackers read,"
   },
   {
     "source": "Krebs on Security",
