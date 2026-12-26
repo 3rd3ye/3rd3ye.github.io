@@ -1,6 +1,13 @@
 [
   {
     "source": "The Hacker News",
+    "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
+    "link": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
+    "date": "2026-12-25",
+    "snippet": "A global law enforcement operation has led to the identification of 5,760 suspects and the seizure of about $142 million in assets as part o"
+  },
+  {
+    "source": "The Hacker News",
     "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
     "link": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
     "date": "2026-12-25",
@@ -26,13 +33,6 @@
     "link": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
     "date": "2026-12-25",
     "snippet": "Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use by the North Korea-link"
-  },
-  {
-    "source": "The Hacker News",
-    "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
-    "link": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
-    "date": "2026-12-25",
-    "snippet": "An nginx server that rejected a client's certificate accepted the same client's next request, because the failed first attempt had changed w"
   },
   {
     "source": "BleepingComputer",
