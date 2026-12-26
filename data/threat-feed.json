@@ -1,6 +1,20 @@
 [
   {
     "source": "The Hacker News",
+    "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
+    "link": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
+    "date": "2026-12-26",
+    "snippet": "Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive p"
+  },
+  {
+    "source": "The Hacker News",
+    "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
+    "link": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
+    "date": "2026-12-26",
+    "snippet": "Australian fashion retailer Supré has disclosed that more than 32,000 customers may have had their credit card information stolen by threat "
+  },
+  {
+    "source": "The Hacker News",
     "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
     "link": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
     "date": "2026-12-25",
@@ -19,20 +33,6 @@
     "link": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
     "date": "2026-12-25",
     "snippet": "Attackers exploited a bug in Coinbase's deposit processing today to steal the cryptocurrency exchange's own money, the company said. It call"
-  },
-  {
-    "source": "The Hacker News",
-    "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
-    "link": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
-    "date": "2026-12-25",
-    "snippet": "Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the "
-  },
-  {
-    "source": "The Hacker News",
-    "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
-    "link": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
-    "date": "2026-12-25",
-    "snippet": "Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use by the North Korea-link"
   },
   {
     "source": "BleepingComputer",
