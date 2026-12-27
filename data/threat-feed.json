@@ -1,5 +1,19 @@
 [
   {
+    "source": "BleepingComputer",
+    "title": "Vodafone data breach exposes banking details of some UK customers",
+    "link": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+    "date": "2026-12-27",
+    "snippet": "Vodafone has confirmed a data breach affecting fewer than 25,000 UK customers, potentially exposing personal information, bank account detai"
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "Rogers warns of data breach impacting internet and TV customers",
+    "link": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
+    "date": "2026-12-27",
+    "snippet": "Canadian telecommunications giant Rogers Communications is warning customers of a data breach after attackers gained access to an internal s"
+  },
+  {
     "source": "The Hacker News",
     "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
     "link": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
@@ -54,20 +68,6 @@
     "link": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
     "date": "2026-12-25",
     "snippet": "Attackers exploited a bug in Coinbase's deposit processing today to steal the cryptocurrency exchange's own money, the company said. It call"
-  },
-  {
-    "source": "BleepingComputer",
-    "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
-    "link": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
-    "date": "2026-12-25",
-    "snippet": "Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors with limited "
-  },
-  {
-    "source": "BleepingComputer",
-    "title": "Singapore healthcare data breach impacts 1.1 million people",
-    "link": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
-    "date": "2026-12-24",
-    "snippet": "Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating"
   },
   {
     "source": "Krebs on Security",
