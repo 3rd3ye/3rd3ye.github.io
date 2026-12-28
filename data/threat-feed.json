@@ -1,10 +1,59 @@
 [
   {
     "source": "The Hacker News",
+    "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
+    "link": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
+    "date": "2026-12-28",
+    "snippet": "A critical flaw in the Cacti network monitoring tool lets someone with no login create a permanent administrator account, a researcher has f"
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
+    "link": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+    "date": "2026-12-28",
+    "snippet": "An unidentified intruder accessed a limited number of Vibe sandboxes in early November, the French company Mistral AI told affected customer"
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
+    "link": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
+    "date": "2026-12-28",
+    "snippet": "A critical flaw in the Apache ActiveMQ Classic message broker can allow an attacker to run code without logging in on any installation that "
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
+    "link": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
+    "date": "2026-12-28",
+    "snippet": "Attackers can run code on HaloPSA servers without signing in by using an exploit chain published yesterday that includes working proof-of-co"
+  },
+  {
+    "source": "The Hacker News",
     "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
     "link": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
     "date": "2026-12-28",
     "snippet": "Opening a specially crafted text file in a vulnerable version of terminal Vim can run operating system commands with the privileges of the p"
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "Microsoft to disable Exchange Online basic auth by default in January",
+    "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/",
+    "date": "2026-12-28",
+    "snippet": "Microsoft warned customers that it will start turning off SMTP basic authentication for Exchange Online by default in late January 2027. [.."
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "Microsoft Teams now lets admins block custom file extensions",
+    "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/",
+    "date": "2026-12-28",
+    "snippet": "Microsoft Teams now lets administrators modify the list of file extensions commonly associated with security threats to meet their company's"
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "Academic publishing giant Springer Nature hit by cyberattack",
+    "link": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/",
+    "date": "2026-12-28",
+    "snippet": "Academic publishing giant Springer Nature has taken some systems and digital platforms offline while investigating a cyberattack detected on"
   },
   {
     "source": "BleepingComputer",
@@ -19,55 +68,6 @@
     "link": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
     "date": "2026-12-27",
     "snippet": "Canadian telecommunications giant Rogers Communications is warning customers of a data breach after attackers gained access to an internal s"
-  },
-  {
-    "source": "The Hacker News",
-    "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
-    "link": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
-    "date": "2026-12-26",
-    "snippet": "Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive p"
-  },
-  {
-    "source": "The Hacker News",
-    "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
-    "link": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
-    "date": "2026-12-26",
-    "snippet": "Australian fashion retailer Supré has disclosed that more than 32,000 customers may have had their credit card information stolen by threat "
-  },
-  {
-    "source": "BleepingComputer",
-    "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
-    "link": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
-    "date": "2026-12-26",
-    "snippet": "Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forc"
-  },
-  {
-    "source": "BleepingComputer",
-    "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
-    "link": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
-    "date": "2026-12-26",
-    "snippet": "Cryptocurrency exchange Coinbase has confirmed that threat actors exploited a vulnerability in its platform on Christmas Day to steal corpor"
-  },
-  {
-    "source": "BleepingComputer",
-    "title": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
-    "link": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
-    "date": "2026-12-26",
-    "snippet": "Kali Linux released version 2026.4, its final update of the year, introducing five new hacking tools, the GNOME 51 desktop environment, nume"
-  },
-  {
-    "source": "The Hacker News",
-    "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
-    "link": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
-    "date": "2026-12-25",
-    "snippet": "A global law enforcement operation has led to the identification of 5,760 suspects and the seizure of about $142 million in assets as part o"
-  },
-  {
-    "source": "The Hacker News",
-    "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
-    "link": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
-    "date": "2026-12-25",
-    "snippet": "Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesia"
   },
   {
     "source": "Krebs on Security",
