@@ -1,5 +1,12 @@
 [
   {
+    "source": "The Hacker News",
+    "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
+    "link": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
+    "date": "2026-12-28",
+    "snippet": "Opening a specially crafted text file in a vulnerable version of terminal Vim can run operating system commands with the privileges of the p"
+  },
+  {
     "source": "BleepingComputer",
     "title": "Vodafone data breach exposes banking details of some UK customers",
     "link": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
@@ -61,13 +68,6 @@
     "link": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
     "date": "2026-12-25",
     "snippet": "Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesia"
-  },
-  {
-    "source": "The Hacker News",
-    "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
-    "link": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
-    "date": "2026-12-25",
-    "snippet": "Attackers exploited a bug in Coinbase's deposit processing today to steal the cryptocurrency exchange's own money, the company said. It call"
   },
   {
     "source": "Krebs on Security",
