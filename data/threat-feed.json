@@ -1,73 +1,73 @@
 [
   {
     "source": "The Hacker News",
-    "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
-    "link": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
+    "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
+    "link": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
     "date": "2026-12-28",
-    "snippet": "A critical flaw in the Cacti network monitoring tool lets someone with no login create a permanent administrator account, a researcher has f"
+    "snippet": "Cover up the first half of a few stories this week and try to guess how the attackers got in. Someone's been digging through the board's ema"
   },
   {
     "source": "The Hacker News",
-    "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
-    "link": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+    "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
+    "link": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
     "date": "2026-12-28",
-    "snippet": "An unidentified intruder accessed a limited number of Vibe sandboxes in early November, the French company Mistral AI told affected customer"
+    "snippet": "Cybersecurity researchers have disclosed details of a cybersecurity campaign in which an unknown threat actor has been observed attempting t"
   },
   {
     "source": "The Hacker News",
-    "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
-    "link": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
+    "title": "Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation",
+    "link": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html",
     "date": "2026-12-28",
-    "snippet": "A critical flaw in the Apache ActiveMQ Classic message broker can allow an attacker to run code without logging in on any installation that "
+    "snippet": "Unknown threat actors managed to push nine malicious versions of a Python library named adalflow over a span of two hours to push a credenti"
   },
   {
     "source": "The Hacker News",
-    "title": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
-    "link": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
+    "title": "CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo",
+    "link": "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html",
     "date": "2026-12-28",
-    "snippet": "Attackers can run code on HaloPSA servers without signing in by using an exploit chain published yesterday that includes working proof-of-co"
+    "snippet": "Cybersecurity researchers have disclosed details of a sophisticated malware campaign dubbed CryRaster that employs three seemingly harmless "
   },
   {
     "source": "The Hacker News",
-    "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
-    "link": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
+    "title": "Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic",
+    "link": "https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html",
     "date": "2026-12-28",
-    "snippet": "Opening a specially crafted text file in a vulnerable version of terminal Vim can run operating system commands with the privileges of the p"
+    "snippet": "Google on Sunday said it has started rolling out safeguards into its latest Gemini artificial intelligence (AI) models to prevent them from "
   },
   {
     "source": "BleepingComputer",
-    "title": "Microsoft to disable Exchange Online basic auth by default in January",
-    "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/",
+    "title": "Japan suspends some online services after My Number Portal breach",
+    "link": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
     "date": "2026-12-28",
-    "snippet": "Microsoft warned customers that it will start turning off SMTP basic authentication for Exchange Online by default in late January 2027. [.."
+    "snippet": "Japan's Digital Agency has disclosed a cybersecurity incident involving unauthorized access to government application systems that has poten"
   },
   {
     "source": "BleepingComputer",
-    "title": "Microsoft Teams now lets admins block custom file extensions",
-    "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/",
+    "title": "Blackboard confirms security breach behind global LMS outage",
+    "link": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
     "date": "2026-12-28",
-    "snippet": "Microsoft Teams now lets administrators modify the list of file extensions commonly associated with security threats to meet their company's"
+    "snippet": "Blackboard has confirmed that it took its Learning Management System (LMS) service offline after a security breach that impacted some custom"
   },
   {
     "source": "BleepingComputer",
-    "title": "Academic publishing giant Springer Nature hit by cyberattack",
-    "link": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/",
+    "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
+    "link": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
     "date": "2026-12-28",
-    "snippet": "Academic publishing giant Springer Nature has taken some systems and digital platforms offline while investigating a cyberattack detected on"
+    "snippet": "Hackers are exploiting a critical vulnerability in unpatched, self-hosted HaloPSA platforms used by IT service providers, after the exploit "
   },
   {
     "source": "BleepingComputer",
-    "title": "Vodafone data breach exposes banking details of some UK customers",
-    "link": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
-    "date": "2026-12-27",
-    "snippet": "Vodafone has confirmed a data breach affecting fewer than 25,000 UK customers, potentially exposing personal information, bank account detai"
+    "title": "Mistral AI discloses breach, asks users to rotate credentials",
+    "link": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+    "date": "2026-12-28",
+    "snippet": "Paris-based artificial intelligence (AI) company Mistral AI notified customers of a security breach after attackers accessed their Vibe sand"
   },
   {
     "source": "BleepingComputer",
-    "title": "Rogers warns of data breach impacting internet and TV customers",
-    "link": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
-    "date": "2026-12-27",
-    "snippet": "Canadian telecommunications giant Rogers Communications is warning customers of a data breach after attackers gained access to an internal s"
+    "title": "Anthropic removes Claude app system scanner after privacy backlash",
+    "link": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
+    "date": "2026-12-28",
+    "snippet": "Anthropic has disabled a device-fingerprinting mechanism in Claude Desktop for Windows and macOS after a researcher uncovered an extensive d"
   },
   {
     "source": "Krebs on Security",
