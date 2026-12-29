@@ -1,38 +1,66 @@
 [
   {
     "source": "The Hacker News",
-    "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
-    "link": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
-    "date": "2026-12-28",
-    "snippet": "Cover up the first half of a few stories this week and try to guess how the attackers got in. Someone's been digging through the board's ema"
+    "title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
+    "link": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
+    "date": "2026-12-29",
+    "snippet": "A flaw in the Linux kernel can let traffic from the public IPv6 internet reach an SSH service that the server's own firewall blocks, researc"
   },
   {
     "source": "The Hacker News",
-    "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
-    "link": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
-    "date": "2026-12-28",
-    "snippet": "Cybersecurity researchers have disclosed details of a cybersecurity campaign in which an unknown threat actor has been observed attempting t"
+    "title": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code",
+    "link": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html",
+    "date": "2026-12-29",
+    "snippet": "Livewire, a full-stack framework for Laravel, has released patches for a critical security flaw that, if successfully exploited, could resul"
   },
   {
     "source": "The Hacker News",
-    "title": "Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation",
-    "link": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html",
-    "date": "2026-12-28",
-    "snippet": "Unknown threat actors managed to push nine malicious versions of a Python library named adalflow over a span of two hours to push a credenti"
+    "title": "A Defensive Framework to Mitigate Agentic Attacks",
+    "link": "https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html",
+    "date": "2026-12-29",
+    "snippet": "The intrusion attack no longer needs a person Attackers now hand the whole intrusion to software. Agentic offensive frameworks give AI agent"
   },
   {
     "source": "The Hacker News",
-    "title": "CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo",
-    "link": "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html",
-    "date": "2026-12-28",
-    "snippet": "Cybersecurity researchers have disclosed details of a sophisticated malware campaign dubbed CryRaster that employs three seemingly harmless "
+    "title": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type and Rocket Software Flaws",
+    "link": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html",
+    "date": "2026-12-29",
+    "snippet": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added three security flaws impacting Six Apart Movable Type, Soni"
   },
   {
     "source": "The Hacker News",
-    "title": "Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic",
-    "link": "https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html",
-    "date": "2026-12-28",
-    "snippet": "Google on Sunday said it has started rolling out safeguards into its latest Gemini artificial intelligence (AI) models to prevent them from "
+    "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
+    "link": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
+    "date": "2026-12-29",
+    "snippet": "A maximum-severity security flaw impacting ByteDance UI-TARS, an open-source artificial intelligence (AI) agent, has come under active explo"
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "Red Hat takes Ansible Galaxy offline following security breach",
+    "link": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/",
+    "date": "2026-12-29",
+    "snippet": "Red Hat has taken its Ansible Galaxy community hub offline while it investigates a security breach that cybersecurity firm Lava reported ove"
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "Microsoft Defender fails to block malicious sites on iPhones",
+    "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones/",
+    "date": "2026-12-29",
+    "snippet": "Microsoft says iPhone users who updated to iOS 27 can still open malicious websites that IT teams have blocked using Microsoft Defender for "
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "CISA confirms SonicWall auth bypass now exploited in attacks",
+    "link": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/",
+    "date": "2026-12-29",
+    "snippet": "The US Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that a recently patched SonicWall authentication bypass flaw is"
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "Citrix discloses breach, urges customers to rotate credentials",
+    "link": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
+    "date": "2026-12-29",
+    "snippet": "Citrix warned customers that attackers who breached its Endpoint Management cloud service on Christmas Eve stole sensitive data, including c"
   },
   {
     "source": "BleepingComputer",
@@ -40,34 +68,6 @@
     "link": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
     "date": "2026-12-28",
     "snippet": "Japan's Digital Agency has disclosed a cybersecurity incident involving unauthorized access to government application systems that has poten"
-  },
-  {
-    "source": "BleepingComputer",
-    "title": "Blackboard confirms security breach behind global LMS outage",
-    "link": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
-    "date": "2026-12-28",
-    "snippet": "Blackboard has confirmed that it took its Learning Management System (LMS) service offline after a security breach that impacted some custom"
-  },
-  {
-    "source": "BleepingComputer",
-    "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
-    "link": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
-    "date": "2026-12-28",
-    "snippet": "Hackers are exploiting a critical vulnerability in unpatched, self-hosted HaloPSA platforms used by IT service providers, after the exploit "
-  },
-  {
-    "source": "BleepingComputer",
-    "title": "Mistral AI discloses breach, asks users to rotate credentials",
-    "link": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
-    "date": "2026-12-28",
-    "snippet": "Paris-based artificial intelligence (AI) company Mistral AI notified customers of a security breach after attackers accessed their Vibe sand"
-  },
-  {
-    "source": "BleepingComputer",
-    "title": "Anthropic removes Claude app system scanner after privacy backlash",
-    "link": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
-    "date": "2026-12-28",
-    "snippet": "Anthropic has disabled a device-fingerprinting mechanism in Claude Desktop for Windows and macOS after a researcher uncovered an extensive d"
   },
   {
     "source": "Krebs on Security",
