@@ -1,6 +1,13 @@
 [
   {
     "source": "The Hacker News",
+    "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
+    "link": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
+    "date": "2026-12-30",
+    "snippet": "An intruder gained access to some of the Apache Software Foundation's internal systems, backups, and the credentials stored there, the found"
+  },
+  {
+    "source": "The Hacker News",
     "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
     "link": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
     "date": "2026-12-29",
@@ -26,13 +33,6 @@
     "link": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
     "date": "2026-12-29",
     "snippet": "A flaw in the Linux kernel can let traffic from the public IPv6 internet reach an SSH service that the server's own firewall blocks, researc"
-  },
-  {
-    "source": "The Hacker News",
-    "title": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code",
-    "link": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html",
-    "date": "2026-12-29",
-    "snippet": "Livewire, a full-stack framework for Laravel, has released patches for a critical security flaw that, if successfully exploited, could resul"
   },
   {
     "source": "BleepingComputer",
@@ -71,16 +71,16 @@
   },
   {
     "source": "Krebs on Security",
+    "title": "Happy 17th Birthday to KrebsOnSecurity.com",
+    "link": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+    "date": "2026-12-29",
+    "snippet": "KrebsOnSecurity celebrates its 17th anniversary today! Congratulations on making it through a rather tumultuous year that ceaselessly tested"
+  },
+  {
+    "source": "Krebs on Security",
     "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
     "link": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
     "date": "2026-12-21",
     "snippet": "The Department of Justice (DOJ) today unsealed an indictment against two French nationals wanted for alleged involvement with ShinyHunters, "
-  },
-  {
-    "source": "Krebs on Security",
-    "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
-    "link": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
-    "date": "2026-12-16",
-    "snippet": "The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corp"
   }
 ]
