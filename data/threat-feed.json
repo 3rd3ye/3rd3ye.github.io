@@ -1,6 +1,20 @@
 [
   {
     "source": "The Hacker News",
+    "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
+    "link": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
+    "date": "2026-12-30",
+    "snippet": "A mass exploitation campaign has targeted thousands of Citrix NetScaler endpoints using a now-patched authentication bypass vulnerability, a"
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
+    "link": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html",
+    "date": "2026-12-30",
+    "snippet": "UniFi has released security updates to address 10 security flaws in UniFi OS, including critical bugs that could be exploited to expose sens"
+  },
+  {
+    "source": "The Hacker News",
     "title": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
     "link": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",
     "date": "2026-12-30",
@@ -21,11 +35,32 @@
     "snippet": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday placed four vulnerabilities affecting Teclib GLPI, pluginsGLPI, "
   },
   {
-    "source": "The Hacker News",
-    "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
-    "link": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
+    "source": "BleepingComputer",
+    "title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
+    "link": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
     "date": "2026-12-30",
-    "snippet": "An intruder gained access to some of the Apache Software Foundation's internal systems, backups, and the credentials stored there, the found"
+    "snippet": "The US government is warning that mathematical discoveries made by AI labs put some widely used encryption algorithms at risk, including ell"
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "Princess Cruises phishing emails use real customer booking data",
+    "link": "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/",
+    "date": "2026-12-30",
+    "snippet": "Princess Cruises customers are being targeted in a phishing campaign that uses legitimate reservation information and company emails to tric"
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
+    "link": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/",
+    "date": "2026-12-30",
+    "snippet": "An attacker using variants of the SynkLoader malware in fake IT support campaigns exfiltrated more than 43GB of data from a single organizat"
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "Apache Software Foundation discloses breach, resets credentials",
+    "link": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/",
+    "date": "2026-12-30",
+    "snippet": "The Apache Software Foundation (ASF) disclosed a security breach after attackers gained access to internal systems and backups in an early D"
   },
   {
     "source": "BleepingComputer",
@@ -33,41 +68,6 @@
     "link": "https://www.bleepingcomputer.com/news/security/webinar-why-protecting-passwords-is-no-longer-enough/",
     "date": "2026-12-30",
     "snippet": "Attackers don't always need to steal passwords to compromise corporate accounts. Join BleepingComputer and Nord Security for a live webinar "
-  },
-  {
-    "source": "BleepingComputer",
-    "title": "26-year-old Linux glibc flaw gives hackers root on most distros",
-    "link": "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/",
-    "date": "2026-12-30",
-    "snippet": "A 26-year-old local privilege escalation flaw in the GNU C Library (glibc) allows unprivileged local attackers to gain root on default insta"
-  },
-  {
-    "source": "BleepingComputer",
-    "title": "Coinbase says Christmas Day hack didn't affect customer funds",
-    "link": "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/",
-    "date": "2026-12-30",
-    "snippet": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers behind a crypto theft incident on Christmas Day didn't st"
-  },
-  {
-    "source": "BleepingComputer",
-    "title": "New BunkerBuster Linux kernel flaw lets attackers bypass firewalls",
-    "link": "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/",
-    "date": "2026-12-30",
-    "snippet": "A 12-year-old Linux kernel security flaw (dubbed BunkerBuster) can let remote attackers bypass host-based IPv6 firewall rules and reach inte"
-  },
-  {
-    "source": "The Hacker News",
-    "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
-    "link": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
-    "date": "2026-12-29",
-    "snippet": "Google on Tuesday disclosed that an unknown attacker exploited a flaw involving an employee credential to breach a testing environment and s"
-  },
-  {
-    "source": "BleepingComputer",
-    "title": "PaperCut patches seven flaws exploited in zero-day attacks",
-    "link": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
-    "date": "2026-12-29",
-    "snippet": "PaperCut has released emergency security updates for its NG and MF print management software, addressing seven flaws, some of them exploited"
   },
   {
     "source": "Krebs on Security",
