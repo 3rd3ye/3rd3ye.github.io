@@ -1,6 +1,13 @@
 [
   {
     "source": "The Hacker News",
+    "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
+    "link": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
+    "date": "2026-12-31",
+    "snippet": "ZeroTier has disclosed details of a breach that involved unauthorized access to its systems by leveraging a suspected zero-day vulnerability"
+  },
+  {
+    "source": "The Hacker News",
     "title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
     "link": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
     "date": "2026-12-31",
@@ -28,11 +35,32 @@
     "snippet": "Google has announced that it's upgrading Android's network stack to be quantum-resistant to combat the threat posed by the advent of a futur"
   },
   {
-    "source": "The Hacker News",
-    "title": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
-    "link": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html",
+    "source": "BleepingComputer",
+    "title": "Virginia declares state of emergency over escalating AI cyberattacks",
+    "link": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
     "date": "2026-12-31",
-    "snippet": "The U.S. National Institute of Standards and Technology has deprecated P-256 and Ed25519, two widely used signature and key-exchange algorit"
+    "snippet": "Virginia Governor Abigail Spanberger declared a state of emergency on Thursday in response to escalating cyber threats and ongoing cyberatta"
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
+    "link": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
+    "date": "2026-12-31",
+    "snippet": "Anthropic has confirmed that it was targeted in unsuccessful cyberattacks around the same time hackers breached Google and stole code from t"
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "Vail Resorts data breach exposed personal info of 8.9 million guests",
+    "link": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/",
+    "date": "2026-12-31",
+    "snippet": "Nearly 9 million email addresses from Vail Resorts' systems have been leaked after the Inception extortion gang published stolen data. [...]"
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "Zoho confirms data breach after hackers compromise employee accounts",
+    "link": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/",
+    "date": "2026-12-31",
+    "snippet": "Zoho has disclosed a data breach after hackers compromised the work accounts of two employees through a social engineering attack. [...]"
   },
   {
     "source": "BleepingComputer",
@@ -40,34 +68,6 @@
     "link": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/",
     "date": "2026-12-31",
     "snippet": "A vulnerability in the terminal-based Vim text editor for Linux and other Unix-like systems allows attackers to execute arbitrary operating "
-  },
-  {
-    "source": "BleepingComputer",
-    "title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
-    "link": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
-    "date": "2026-12-30",
-    "snippet": "The US government is warning that mathematical discoveries made by AI labs put some widely used encryption algorithms at risk, including ell"
-  },
-  {
-    "source": "BleepingComputer",
-    "title": "Princess Cruises phishing emails use real customer booking data",
-    "link": "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/",
-    "date": "2026-12-30",
-    "snippet": "Princess Cruises customers are being targeted in a phishing campaign that uses legitimate reservation information and company emails to tric"
-  },
-  {
-    "source": "BleepingComputer",
-    "title": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
-    "link": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/",
-    "date": "2026-12-30",
-    "snippet": "An attacker using variants of the SynkLoader malware in fake IT support campaigns exfiltrated more than 43GB of data from a single organizat"
-  },
-  {
-    "source": "BleepingComputer",
-    "title": "Apache Software Foundation discloses breach, resets credentials",
-    "link": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/",
-    "date": "2026-12-30",
-    "snippet": "The Apache Software Foundation (ASF) disclosed a security breach after attackers gained access to internal systems and backups in an early D"
   },
   {
     "source": "Krebs on Security",
