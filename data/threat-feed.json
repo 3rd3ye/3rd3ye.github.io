@@ -1,38 +1,45 @@
 [
   {
     "source": "The Hacker News",
-    "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
-    "link": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
+    "title": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count",
+    "link": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html",
     "date": "2027-01-01",
-    "snippet": "Some of the software showing up in this week's crime reports is stuff you'd happily pay for. Remote support tools, for one. The people using"
+    "snippet": "Over the past few years, as frontier AI labs have fundamentally changed how vulnerabilities are discovered and how defenders do their daily "
   },
   {
     "source": "The Hacker News",
-    "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
-    "link": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
-    "date": "2026-12-31",
-    "snippet": "ZeroTier has disclosed details of a breach that involved unauthorized access to its systems by leveraging a suspected zero-day vulnerability"
+    "title": "ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates",
+    "link": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
+    "date": "2027-01-01",
+    "snippet": "ProjectDiscovery, which is known for its Nuclei open-source vulnerability scanner, acknowledged it had its own \"Hugging Face moment\" after a"
   },
   {
     "source": "The Hacker News",
-    "title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
-    "link": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
-    "date": "2026-12-31",
-    "snippet": "GitHub on Wednesday disclosed that it took immediate action to address a potential security issue that could have allowed a threat actor to "
+    "title": "Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years",
+    "link": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
+    "date": "2027-01-01",
+    "snippet": "Anthropic has confirmed that it \"unintentionally\" transmitted chat, project, and artifact titles to fraud prevention platform Sift for over "
   },
   {
     "source": "The Hacker News",
-    "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
-    "link": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
-    "date": "2026-12-31",
-    "snippet": "Artificial intelligence (AI) company Anthropic was unsuccessfully targeted by a cyber attack similar to a recent incident disclosed by Googl"
+    "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
+    "link": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
+    "date": "2027-01-01",
+    "snippet": "Foxit has disclosed that it has been the target of a coordinated cyber attack targeting its systems, including Foxit Admin Console, followin"
   },
   {
     "source": "The Hacker News",
-    "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
-    "link": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
-    "date": "2026-12-31",
-    "snippet": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added eight security flaws impacting Trellix HX Console, Broad"
+    "title": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens",
+    "link": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
+    "date": "2027-01-01",
+    "snippet": "Business process automation platform Zapier has disclosed a security incident involving customer records and configuration data. The company"
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
+    "link": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/",
+    "date": "2027-01-01",
+    "snippet": "A new iOS 27 exploit kit named \"d0wnp0ur\" is being deployed on hacked websites, allowing attackers to target vulnerable iPhones in attempts "
   },
   {
     "source": "BleepingComputer",
@@ -61,13 +68,6 @@
     "link": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/",
     "date": "2026-12-31",
     "snippet": "Zoho has disclosed a data breach after hackers compromised the work accounts of two employees through a social engineering attack. [...]"
-  },
-  {
-    "source": "BleepingComputer",
-    "title": "New Vim flaw allows Linux, macOS command execution when opening files",
-    "link": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/",
-    "date": "2026-12-31",
-    "snippet": "A vulnerability in the terminal-based Vim text editor for Linux and other Unix-like systems allows attackers to execute arbitrary operating "
   },
   {
     "source": "Krebs on Security",
